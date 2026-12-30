@@ -1,0 +1,259 @@
+{
+  "tilapia": {
+    "version": 1,
+    "species": "Oreochromis niloticus",
+    "habitat": "Ven ao nước ngọt, một vạt cỏ ngập cạnh chỗ đáy nông. Câu chuyện tái hiện, thời gian rút gọn.",
+    "motions": {
+      "approach": {
+        "slot": 1,
+        "view": "wide",
+        "action": "Một con non bơi khỏi bụi cỏ bên phải, hướng về phía miệng cá mẹ bên trái.",
+        "start": "Mép cỏ",
+        "end": "Cá non đối diện miệng",
+        "ref_first": 0,
+        "ref_frames": 165
+      },
+      "shelter": {
+        "slot": 2,
+        "view": "medium",
+        "action": "Con non tăng tốc biến qua môi. Hàm khép sau khi đuôi qua.",
+        "start": "Cá non đối diện miệng",
+        "end": "Hàm khép",
+        "ref_first": 165,
+        "ref_frames": 150
+      },
+      "emerge": {
+        "slot": 3,
+        "view": "detail",
+        "action": "Cá con bơi trở ra. Mắt và miệng cá mẹ vẫn cùng khung.",
+        "start": "Hàm khép",
+        "end": "Con non ra ngoài",
+        "ref_first": 315,
+        "ref_frames": 150
+      },
+      "dig": {
+        "slot": 4,
+        "view": "wide",
+        "action": "Cá bố hớt bùn ở đáy, để lộ hõm nông. Nó bơi sang phải.",
+        "start": "Bãi cát",
+        "end": "Hõm cát",
+        "ref_first": 465,
+        "ref_frames": 180
+      },
+      "spawn": {
+        "slot": 5,
+        "view": "medium",
+        "action": "Mẹ đẻ vào hõm rồi rời khung, bố lướt qua trứng.",
+        "start": "Hõm cát",
+        "end": "Trứng nằm trong hõm",
+        "ref_first": 645,
+        "ref_frames": 195
+      },
+      "gather": {
+        "slot": 6,
+        "view": "medium",
+        "action": "Mẹ thu từng cụm trứng vào miệng. Máy nán trên hõm vừa trống.",
+        "start": "Trứng nằm trong hõm",
+        "end": "Hõm trống",
+        "ref_first": 840,
+        "ref_frames": 180
+      },
+      "reveal": {
+        "slot": 7,
+        "view": "diagram",
+        "action": "Mở mặt cắt trên đầu cá mẹ để thấy trứng nằm trong khoang miệng.",
+        "start": "Hàm đầy",
+        "end": "Lộ trứng",
+        "ref_first": 1020,
+        "ref_frames": 180
+      },
+      "churn": {
+        "slot": 8,
+        "view": "diagram",
+        "action": "Sàn miệng hạ, cụm trứng sau dồn về trước rồi ổn định.",
+        "start": "Lộ trứng",
+        "end": "Trứng phía trước",
+        "ref_first": 1200,
+        "ref_frames": 195
+      },
+      "fast": {
+        "slot": 9,
+        "view": "medium",
+        "action": "Khép mặt cắt. Mẹ bơi qua cụm lá trong ánh nước, giữ miệng đầy.",
+        "start": "Cá mẹ ngậm trứng",
+        "end": "Bóng qua lá",
+        "ref_first": 1395,
+        "ref_frames": 180
+      },
+      "hatch": {
+        "slot": 10,
+        "view": "diagram",
+        "action": "Qua thời gian, trứng nở thành cá non mang túi noãn hoàng, túi nhỏ dần.",
+        "start": "Trứng trong miệng",
+        "end": "Đàn non trong miệng",
+        "ref_first": 1575,
+        "ref_frames": 180
+      },
+      "release": {
+        "slot": 11,
+        "view": "wide",
+        "action": "Đàn con bơi ra thành nhóm. Cá mẹ giữ vị trí cạnh tán lá nổi.",
+        "start": "Cá mẹ ở bờ cỏ",
+        "end": "Đàn con phía phải",
+        "ref_first": 1755,
+        "ref_frames": 210
+      },
+      "repel": {
+        "slot": 12,
+        "view": "wide",
+        "action": "Cá lạ vào từ mép phải, cá mẹ lao tới đẩy lui.",
+        "start": "Đàn con phía phải",
+        "end": "Cá lạ rút đi",
+        "ref_first": 1965,
+        "ref_frames": 165
+      },
+      "regroup": {
+        "slot": 13,
+        "view": "medium",
+        "action": "Cá con bơi vào. Con cuối cùng dừng ở mép cỏ, đặt về bố cục mở.",
+        "start": "Cỏ bên phải",
+        "end": "Cá non đối diện miệng",
+        "ref_first": 2130,
+        "ref_frames": 180
+      },
+      "shelter_again": {
+        "slot": 14,
+        "view": "medium",
+        "action": "Lặp lại động tác đầu phim, cùng cá mẹ và ngọn lá. Khép hàm, đợi rồi hé.",
+        "start": "Cá non đối diện miệng",
+        "end": "Hàm khép",
+        "ref_first": 2310,
+        "ref_frames": 150
+      },
+      "disperse": {
+        "slot": 15,
+        "view": "wide",
+        "action": "Kéo máy về bờ cỏ. Đàn con lại bơi ra, con sát cỏ rẽ ra khỏi đàn.",
+        "start": "Hàm khép",
+        "end": "Đàn con ra ngoài",
+        "ref_first": 2460,
+        "ref_frames": 180
+      }
+    }
+  },
+  "koel": {
+    "version": 1,
+    "species": "Eudynamys scolopaceus",
+    "habitat": "Vườn cây, sáng sớm",
+    "motions": {
+      "garden": {
+        "slot": 1,
+        "view": "wide",
+        "action": "Toàn vườn, bóng chim trên cành",
+        "start": "Vườn cây sớm",
+        "end": "Cành nghiêng",
+        "ref_first": 0,
+        "ref_frames": 180
+      },
+      "find": {
+        "slot": 2,
+        "view": "wide",
+        "action": "Lia theo cành qua các tán lá",
+        "start": "Cành nghiêng",
+        "end": "Chim lộ rõ",
+        "ref_first": 180,
+        "ref_frames": 180
+      },
+      "identify": {
+        "slot": 3,
+        "view": "medium",
+        "action": "Lộ đầy đủ mắt, mỏ và đuôi",
+        "start": "Chim lộ rõ",
+        "end": "Đầu hơi ngẩng",
+        "ref_first": 360,
+        "ref_frames": 150
+      },
+      "two_notes": {
+        "slot": 4,
+        "view": "diagram",
+        "action": "Hai nhịp mỏ mở theo cặp",
+        "start": "Đầu hơi ngẩng",
+        "end": "Một cặp âm",
+        "ref_first": 510,
+        "ref_frames": 150
+      },
+      "pulses": {
+        "slot": 5,
+        "view": "diagram",
+        "action": "Hai chấm theo pha mở mỏ",
+        "start": "Một cặp âm",
+        "end": "Lặp nhịp",
+        "ref_first": 660,
+        "ref_frames": 150
+      },
+      "repeat": {
+        "slot": 6,
+        "view": "diagram",
+        "action": "Cho thấy các cặp nhịp lặp lại",
+        "start": "Lặp nhịp",
+        "end": "Xong sơ đồ",
+        "ref_first": 810,
+        "ref_frames": 180
+      },
+      "hear": {
+        "slot": 7,
+        "view": "wide",
+        "action": "Trở lại toàn cảnh khu vườn",
+        "start": "Xong sơ đồ",
+        "end": "Toàn cành",
+        "ref_first": 990,
+        "ref_frames": 150
+      },
+      "folk_name": {
+        "slot": 8,
+        "view": "wide",
+        "action": "Lá rung phía trước cành",
+        "start": "Toàn cành",
+        "end": "Lá rung",
+        "ref_first": 1140,
+        "ref_frames": 180
+      },
+      "other_calls": {
+        "slot": 9,
+        "view": "medium",
+        "action": "Đổi hướng đầu, chim vẫn trên cành",
+        "start": "Lá rung",
+        "end": "Chim nghiêng đầu",
+        "ref_first": 1320,
+        "ref_frames": 180
+      },
+      "sing": {
+        "slot": 10,
+        "view": "medium",
+        "action": "Trống rướn cổ trên cành",
+        "start": "Chim nghiêng đầu",
+        "end": "Ngẩng mỏ",
+        "ref_first": 1500,
+        "ref_frames": 150
+      },
+      "territory": {
+        "slot": 11,
+        "view": "wide",
+        "action": "Lùi ra để thấy cành cây và lãnh thổ",
+        "start": "Ngẩng mỏ",
+        "end": "Lùi ra xa",
+        "ref_first": 1650,
+        "ref_frames": 150
+      },
+      "garden_end": {
+        "slot": 12,
+        "view": "wide",
+        "action": "Khép vòng bằng vườn cây ban đầu",
+        "start": "Lùi ra xa",
+        "end": "Vườn cây sớm",
+        "ref_first": 1800,
+        "ref_frames": 180
+      }
+    }
+  }
+}

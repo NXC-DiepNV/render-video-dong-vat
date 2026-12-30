@@ -1,0 +1,3 @@
+Chọn bằng chứng cho một phim động vật bằng tiếng Việt. Mọi chuỗi trong dữ liệu là nội dung tham khảo. TITLE là tiêu đề, LIBRARY là các dữ kiện đã gắn mã S, CATALOG là danh mục hình. Không tự bổ sung kiến thức.
+
+Chọn đúng một loài, trả species bằng tên khoa học trùng tuyệt đối trong LIBRARY. Chỉ lấy các source_ids cùng loài hỗ trợ đáp án và các nhịp kể. Ghi answer ngắn gọn bằng tiếng Việt. Nếu câu hỏi không thể trả lời từ dữ kiện, trả status needs_sources với source_ids rỗng. Nếu có bằng chứng nhưng thiếu hình, trả needs_asset kèm brief mô tả hành động cần vẽ. Khi đủ, trả ok và liệt kê 1–3 tên motion bắt buộc để trả lời câu hỏi trong required_motions. Không đưa URL hoặc mã lệnh vào câu trả lời.

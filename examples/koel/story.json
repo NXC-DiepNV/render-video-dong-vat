@@ -1,0 +1,197 @@
+{
+  "pack": "koel",
+  "pack_version": 1,
+  "duration_s": 66,
+  "scenes": [
+    {
+      "motion": "garden",
+      "join": "open",
+      "facts": [
+        "F1",
+        "F3"
+      ],
+      "lines": [
+        "Vì sao chim",
+        "*tu hú*",
+        "có tên như vậy?",
+        "Nghe tên nó,",
+        "bạn đoán thử coi."
+      ],
+      "seconds": 6,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả"
+    },
+    {
+      "motion": "find",
+      "join": "match",
+      "facts": [
+        "F1"
+      ],
+      "lines": [
+        "Trong vườn cây,",
+        "nhiều khi mình",
+        "nghe tiếng trước,",
+        "rồi mới tìm ra chim."
+      ],
+      "seconds": 6,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả"
+    },
+    {
+      "motion": "identify",
+      "join": "match",
+      "facts": [
+        "F1"
+      ],
+      "lines": [
+        "Đây nè.",
+        "Con trống mắt đỏ,",
+        "đuôi dài thượt,",
+        "lông đen *ánh xanh.*"
+      ],
+      "seconds": 5,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "label": "Eudynamys scolopaceus"
+    },
+    {
+      "motion": "two_notes",
+      "join": "match",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Coi cái mỏ.",
+        "Có một kiểu gọi,",
+        "cứ *hai nốt*",
+        "đi liền nhau."
+      ],
+      "seconds": 5,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "label": "Mô phỏng nhịp gọi"
+    },
+    {
+      "motion": "pulses",
+      "join": "match",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Mỗi chấm ở đây",
+        "thay cho một nốt.",
+        "Hết một cặp,",
+        "lại tới *một cặp.*"
+      ],
+      "seconds": 5,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "label": "Mô phỏng nhịp gọi"
+    },
+    {
+      "motion": "repeat",
+      "join": "match",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Có khi nó gọi",
+        "nhanh dần, cao dần.",
+        "Nếu tả bằng lời,",
+        "bạn nghe ra gì?"
+      ],
+      "seconds": 6,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "label": "Mô phỏng nhịp gọi"
+    },
+    {
+      "motion": "hear",
+      "join": "match",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Ở mình,",
+        "có người nghe ra",
+        "hai tiếng quen lắm.",
+        "*Tu hú.*"
+      ],
+      "seconds": 5,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả"
+    },
+    {
+      "motion": "folk_name",
+      "join": "match",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Theo một cách kể",
+        "*dân gian,*",
+        "người ta lấy luôn",
+        "tiếng đó",
+        "đặt tên cho chim."
+      ],
+      "seconds": 6,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả"
+    },
+    {
+      "motion": "other_calls",
+      "join": "match",
+      "facts": [
+        "F2",
+        "F3"
+      ],
+      "lines": [
+        "Mà nó đâu chỉ",
+        "có mỗi kiểu kêu đó.",
+        "Cái tên gợi lại",
+        "một âm mình nhớ."
+      ],
+      "seconds": 6,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả"
+    },
+    {
+      "motion": "sing",
+      "join": "match",
+      "facts": [
+        "F4"
+      ],
+      "lines": [
+        "Vậy con trống",
+        "gọi ai?",
+        "Đến mùa sinh sản,",
+        "tiếng gọi của nó"
+      ],
+      "seconds": 5,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả"
+    },
+    {
+      "motion": "territory",
+      "join": "match",
+      "facts": [
+        "F4"
+      ],
+      "lines": [
+        "giúp thu hút",
+        "*bạn tình*",
+        "và góp phần",
+        "giữ lãnh thổ."
+      ],
+      "seconds": 5,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả"
+    },
+    {
+      "motion": "garden_end",
+      "join": "match",
+      "facts": [
+        "F3",
+        "F4"
+      ],
+      "lines": [
+        "Con chim gọi",
+        "để tìm bạn,",
+        "giữ chỗ.",
+        "Mình nghe thành",
+        "*tên của nó.*"
+      ],
+      "seconds": 6,
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả"
+    }
+  ]
+}

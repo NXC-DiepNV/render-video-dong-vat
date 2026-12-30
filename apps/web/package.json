@@ -1,0 +1,6 @@
+{
+"name":"wildlife-web","private":true,"version":"1.0.0",
+"scripts":{"generate":"openapi-typescript ../../contracts/openapi.yaml -o src/lib/api/schema.ts","dev":"next dev -H 127.0.0.1 -p 3100","start":"next start -H 127.0.0.1 -p 3100","build":"next build --webpack","test":"node --test tests/timeline.test.mjs","lint":"eslint src","typecheck":"tsc --noEmit","browser":"node tests/local.cjs"},
+"dependencies":{"next":"16.5.3","react":"^19.2.0","react-dom":"^19.2.0","lucide-react":"^0.562.0"},
+"devDependencies":{"typescript":"^5.9.3","@types/node":"^22","@types/react":"^19","@types/react-dom":"^19","eslint":"^9","eslint-config-next":"16.5.3","openapi-typescript":"^7","@playwright/test":"^1.55","prettier":"^3"}
+}

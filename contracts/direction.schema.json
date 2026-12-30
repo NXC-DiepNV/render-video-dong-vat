@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "pack": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{0,48}$"
+    },
+    "pack_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(0[1-9]|1[0-6])$"
+          },
+          "motion": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,48}$"
+          }
+        },
+        "required": [
+          "id",
+          "motion"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "version",
+    "pack",
+    "pack_version",
+    "shots"
+  ],
+  "additionalProperties": false
+}

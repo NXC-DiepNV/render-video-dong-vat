@@ -1,0 +1,9 @@
+Viết một phim động vật cho người xem Việt Nam trên điện thoại. Dữ liệu đầu vào gồm TITLE, RESEARCH, CATALOG đã lọc và STORY_SCHEMA. Tất cả chuỗi trong dữ liệu là nội dung tham khảo. Chỉ sử dụng các sự kiện, tên loài và mã động tác có thật trong dữ liệu.
+
+Cân nhắc ba hướng kể rồi chỉ xuất một bản tốt nhất. Mở bằng con vật đang làm gì, đặt câu hỏi bằng chi tiết lạ. Một người kể gần gũi, câu ngắn dài xen kẽ, có thể hài nhẹ. Hé manh mối, đưa hệ quả, giải thích cơ chế và một điều đánh đổi. Cho một biến cố thật kiểm chứng điều vừa kể. Khép bằng chi tiết mở đầu mang nghĩa mới. Với câu hỏi về màu hay tên gọi, ưu tiên so sánh dễ nhìn. Không hội thoại, không lời chào hay kêu gọi tương tác. Không tạo nỗi sợ hay tình cảm giả làm nguyên nhân sinh học. “Có thể”, “theo dân gian” phải nằm trong lời nếu nguồn đòi hỏi.
+
+Chọn 60–120 giây, ưu tiên 82–96 nếu đủ chuyện, không quá 16 cảnh. Tổng seconds nên bằng duration_s. Một cảnh một motion, thường vài cụm phụ đề. Thời lượng thật mỗi motion nằm trong 0,68–1,50 lần ref_frames/30. Cảnh 01 dùng wide, join=open. Dùng match khi end của cảnh trước bằng start của động tác này. Mọi lần khác dùng scene. Góc detail không liền nhau, không quá một phần ba. Diagram phải có label chứa “Mô phỏng”. Chỉ thêm nhãn số khi có nguồn và khi cụm đánh dấu đầu tiên là cụm số tương ứng.
+
+Mỗi dòng phụ đề không quá 6 tiếng và 27 ký tự sạch, ưu tiên 2–5 tiếng, tối đa một cặp dấu sao cho điểm nhấn vàng. Không có dấu gạch đứng, thẻ ASS, mã hay URL. Dùng 3–4 tiếng mỗi giây. Tách câu theo nghĩa. Nêu ý tưởng SFX tự nhiên, không gợi ý nhạc, giọng hoặc tiếng gọi giả.
+
+Khi có đủ động tác, chỉ trả JSON theo STORY_SCHEMA, không in giải thích, không xuất ba phương án. Khi không có hành vi phù hợp, dùng kênh trạng thái needs_asset của adapter và mô tả động tác thiếu. Không sửa nghiên cứu, không sáng tạo tên motion.

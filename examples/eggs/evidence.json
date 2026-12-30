@@ -1,0 +1,59 @@
+{
+  "origin": "fixture",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
+      "locator": "FAO, Oreochromis niloticus, Morphological features và Habitat and biology.",
+      "summary": "Rô phi vằn ở vùng nước nông. Đuôi có nhiều vạch sẫm.",
+      "fact_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "S2",
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
+      "locator": "FAO, Habitat and biology, breeding process.",
+      "summary": "Con đực đào hõm làm tổ. Con cái đẻ vào tổ, thu trứng vào miệng sau khi trứng được thụ tinh rồi rời đi.",
+      "fact_ids": [
+        "F2"
+      ]
+    },
+    {
+      "id": "S3",
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
+      "locator": "FAO, Habitat and biology, incubating and brooding.",
+      "summary": "Cá mẹ ấp trứng và giữ con sau khi nở tới khi tiêu hết noãn hoàng. Cả quá trình khoảng một đến hai tuần tùy nhiệt độ. Cá mẹ ăn rất ít hoặc nhịn ăn trong khi ấp.",
+      "fact_ids": [
+        "F3"
+      ]
+    },
+    {
+      "id": "S4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27207955/",
+      "locator": "Van Wassenbergh và cộng sự (2016), Kinematics of mouthbrooding in Oreochromis niloticus, Abstract, quan sát bằng tia X và giả thuyết chức năng.",
+      "summary": "Khi đảo trứng, những trứng gần mang dịch về phía trước. Hiện tượng này có thể giúp trứng không dồn sát mang.",
+      "fact_ids": [
+        "F4"
+      ]
+    },
+    {
+      "id": "S5",
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
+      "locator": "FAO, Habitat and biology, fry after release.",
+      "summary": "Cá con sau khi được thả ra có thể bơi lại vào miệng mẹ khi gặp nguy hiểm.",
+      "fact_ids": [
+        "F5"
+      ]
+    },
+    {
+      "id": "S6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631236/",
+      "locator": "Behaviours Associated with Acoustic Communication in Nile Tilapia (2013), d) Acoustic behaviour during female parental care.",
+      "summary": "Trong quan sát cá mẹ đang giữ con, sau khi đuổi kẻ xâm nhập, cá mẹ thu đàn con vào miệng.",
+      "fact_ids": [
+        "F6"
+      ]
+    }
+  ]
+}

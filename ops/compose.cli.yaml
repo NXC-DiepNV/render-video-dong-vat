@@ -1,0 +1,18 @@
+# Optional Linux CLI binaries and isolated authentication, only on worker-ai.
+services:
+  worker-ai:
+    init: true
+    volumes:
+      - type: bind
+        source: ./runs/linux-cli-bin
+        target: /opt/studio-cli
+        read_only: true
+        bind:
+          create_host_path: false
+      - cli-profiles:/studio-cli-home
+    environment:
+      AI_CLI_HOME: /studio-cli-home
+      AI_CLI_BIN: ""
+      AI_CLI_DIR: /opt/studio-cli
+volumes:
+  cli-profiles: {}

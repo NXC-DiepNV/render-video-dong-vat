@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "pack": "koel",
+  "pack_version": 1,
+  "shots": [
+    {
+      "id": "01",
+      "motion": "garden"
+    },
+    {
+      "id": "02",
+      "motion": "find"
+    },
+    {
+      "id": "03",
+      "motion": "identify"
+    },
+    {
+      "id": "04",
+      "motion": "two_notes"
+    },
+    {
+      "id": "05",
+      "motion": "pulses"
+    },
+    {
+      "id": "06",
+      "motion": "repeat"
+    },
+    {
+      "id": "07",
+      "motion": "hear"
+    },
+    {
+      "id": "08",
+      "motion": "folk_name"
+    },
+    {
+      "id": "09",
+      "motion": "other_calls"
+    },
+    {
+      "id": "10",
+      "motion": "sing"
+    },
+    {
+      "id": "11",
+      "motion": "territory"
+    },
+    {
+      "id": "12",
+      "motion": "garden_end"
+    }
+  ]
+}

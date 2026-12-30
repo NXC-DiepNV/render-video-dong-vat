@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "species": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 150
+    },
+    "answer": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 650
+    },
+    "facts": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^F[1-9][0-9]*$"
+      },
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/fact"
+      }
+    }
+  },
+  "required": [
+    "species",
+    "answer",
+    "facts"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "properties": {
+        "claim": {
+          "type": "string",
+          "minLength": 1,
+          "allOf": [
+            {
+              "pattern": "\\S"
+            },
+            {
+              "not": {
+                "pattern": "[{}\\\\\\x00-\\x1F]"
+              }
+            }
+          ]
+        },
+        "level": {
+          "enum": [
+            "observed",
+            "supported",
+            "hypothesis",
+            "folk"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://[^/ ]+"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "allOf": [
+            {
+              "pattern": "\\S"
+            },
+            {
+              "not": {
+                "pattern": "[{}\\\\\\x00-\\x1F]"
+              }
+            }
+          ]
+        }
+      },
+      "required": [
+        "claim",
+        "level",
+        "url",
+        "locator"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

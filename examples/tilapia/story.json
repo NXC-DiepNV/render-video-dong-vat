@@ -1,0 +1,258 @@
+{
+  "pack": "tilapia",
+  "pack_version": 1,
+  "duration_s": 88,
+  "scenes": [
+    {
+      "motion": "approach",
+      "join": "open",
+      "facts": [
+        "F1",
+        "F5"
+      ],
+      "lines": [
+        "Cá rô phi vằn",
+        "*bé xíu này*",
+        "lạ lắm nghen.",
+        "Thấy cái miệng",
+        "bự chảng…"
+      ],
+      "seconds": 5.5,
+      "sfx": "Lá xào xạc, nước gợn"
+    },
+    {
+      "motion": "shelter",
+      "join": "match",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Nó chẳng né.",
+        "Bơi thẳng tới.",
+        "Rồi…",
+        "*mất tiêu!*",
+        "Bị nuốt rồi hả?"
+      ],
+      "seconds": 5,
+      "sfx": "Hạ nền, bọt lúc khép miệng"
+    },
+    {
+      "motion": "emerge",
+      "join": "scene",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Khoan.",
+        "Coi kỹ nè.",
+        "Nó lại bơi ra!",
+        "*Còn nguyên.*"
+      ],
+      "seconds": 5,
+      "sfx": "Bọt bật nhẹ"
+    },
+    {
+      "motion": "dig",
+      "join": "scene",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "lines": [
+        "Muốn biết sao,",
+        "coi lại hồi",
+        "nó còn là",
+        "*cái trứng.*",
+        "Cá bố đào",
+        "một hõm dưới đáy."
+      ],
+      "seconds": 6,
+      "sfx": "Cát sột soạt"
+    },
+    {
+      "motion": "spawn",
+      "join": "scene",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Cá mẹ bơi vô,",
+        "đẻ trứng xuống đó.",
+        "Vừa đẻ xong,",
+        "cá bố bơi tới",
+        "*thụ tinh cho trứng.*"
+      ],
+      "seconds": 6.5,
+      "sfx": "Rì rào thấp"
+    },
+    {
+      "motion": "gather",
+      "join": "match",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Tới lượt cá mẹ.",
+        "Nó cúi xuống.",
+        "Gom một mớ.",
+        "Thêm một mớ.",
+        "Ủa,",
+        "*hết sạch trứng?*"
+      ],
+      "seconds": 6,
+      "sfx": "Hai lượt hút nước"
+    },
+    {
+      "motion": "reveal",
+      "join": "scene",
+      "facts": [
+        "F2",
+        "F3"
+      ],
+      "lines": [
+        "Ổ trứng đi rồi.",
+        "Đi theo cá mẹ.",
+        "Nó giữ trứng",
+        "ngay trong miệng",
+        "để *ấp.*"
+      ],
+      "seconds": 6,
+      "sfx": "Chuyển sang âm nước kín",
+      "label": "Mô phỏng"
+    },
+    {
+      "motion": "churn",
+      "join": "match",
+      "facts": [
+        "F4"
+      ],
+      "lines": [
+        "Nhìn dưới cằm nè.",
+        "Mỗi lần đảo trứng,",
+        "mấy quả sát mang",
+        "*dạt ra trước.*",
+        "Có lẽ nhờ vậy,",
+        "trứng bớt dồn ở mang."
+      ],
+      "seconds": 6.5,
+      "sfx": "Hai nhịp nước đảo",
+      "label": "Mô phỏng"
+    },
+    {
+      "motion": "fast",
+      "join": "scene",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Miệng bận ấp trứng,",
+        "ăn kiểu gì ta?",
+        "Cá mẹ ăn ít lắm.",
+        "Có khi",
+        "*nhịn luôn.*"
+      ],
+      "seconds": 6,
+      "sfx": "Tiếng nước nền nhẹ"
+    },
+    {
+      "motion": "hatch",
+      "join": "scene",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Trứng nở.",
+        "Cá con còn ở đó,",
+        "sống nhờ túi",
+        "noãn hoàng dưới bụng.",
+        "Túi ấy",
+        "*nhỏ dần.*"
+      ],
+      "seconds": 6,
+      "sfx": "Bọt nổi thưa",
+      "label": "Mô phỏng · Tua nhanh"
+    },
+    {
+      "motion": "release",
+      "join": "scene",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Khi túi ấy tiêu hết,",
+        "đám nhỏ mới bơi ra.",
+        "Tính từ lúc ấp,",
+        "chừng *một đến hai tuần,*",
+        "tùy nước ấm hay mát."
+      ],
+      "seconds": 7,
+      "sfx": "Bọt nước xòe",
+      "label": "1–2 tuần"
+    },
+    {
+      "motion": "repel",
+      "join": "match",
+      "facts": [
+        "F5",
+        "F6"
+      ],
+      "lines": [
+        "Đang bơi ngon lành,",
+        "một con cá lạ",
+        "*lù lù hiện ra.*",
+        "Cá mẹ phóng tới,",
+        "đuổi nó đi."
+      ],
+      "seconds": 5.5,
+      "sfx": "Nén âm rồi vụt nước"
+    },
+    {
+      "motion": "regroup",
+      "join": "scene",
+      "facts": [
+        "F5",
+        "F6"
+      ],
+      "lines": [
+        "Đám nhỏ tản ra,",
+        "rồi quay đầu.",
+        "Từng con, từng con",
+        "*chui vào miệng mẹ.*",
+        "Còn một đứa…"
+      ],
+      "seconds": 6,
+      "sfx": "Vài bọt nhỏ, nền lắng"
+    },
+    {
+      "motion": "shelter_again",
+      "join": "match",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Nhớ nó hông?",
+        "Tưởng bị ăn.",
+        "Ai dè…",
+        "vô miệng mẹ",
+        "*trốn!*"
+      ],
+      "seconds": 5,
+      "sfx": "Khớp hiệu ứng mở, ngắt một nhịp"
+    },
+    {
+      "motion": "disperse",
+      "join": "match",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Yên rồi.",
+        "Cái cửa lại mở.",
+        "Và nguyên bầy",
+        "*ùa ra.*"
+      ],
+      "seconds": 6,
+      "sfx": "Gợn nước, rồi tan dần"
+    }
+  ]
+}

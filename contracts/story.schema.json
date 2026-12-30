@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "pack": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 49
+    },
+    "pack_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "duration_s": {
+      "type": "number",
+      "minimum": 60,
+      "maximum": 120
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "motion": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 49
+          },
+          "join": {
+            "enum": [
+              "open",
+              "match",
+              "scene"
+            ]
+          },
+          "facts": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^F[1-9][0-9]*$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "lines": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "allOf": [
+                {
+                  "pattern": "\\S"
+                },
+                {
+                  "not": {
+                    "pattern": "[{}\\\\\\x00-\\x1F]"
+                  }
+                }
+              ],
+              "maxLength": 29,
+              "pattern": "^[^*|]*(\\*[^*|]+\\*[^*|]*)?$"
+            },
+            "maxItems": 22
+          },
+          "seconds": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 20
+          },
+          "sfx": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "allOf": [
+              {
+                "pattern": "\\S"
+              },
+              {
+                "not": {
+                  "pattern": "[{}\\\\\\x00-\\x1F]"
+                }
+              }
+            ],
+            "maxLength": 42,
+            "pattern": "^[^|*]+$"
+          },
+          "cue_weights": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "motion",
+          "join",
+          "facts",
+          "lines",
+          "seconds",
+          "sfx"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 16
+    }
+  },
+  "required": [
+    "pack",
+    "pack_version",
+    "duration_s",
+    "scenes"
+  ],
+  "additionalProperties": false
+}

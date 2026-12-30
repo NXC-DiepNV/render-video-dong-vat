@@ -1,0 +1,30 @@
+{
+  "species": "Eudynamys scolopaceus",
+  "answer": "Theo một cách lý giải dân gian, tên gọi gợi lại cách người Việt nghe một cặp âm của chim.",
+  "facts": {
+    "F1": {
+      "level": "observed",
+      "claim": "Con trống đuôi dài, mắt đỏ, lông đen ánh xanh, mỏ xanh nhạt. Có thể nghe trước khi nhìn thấy.",
+      "url": "https://avs.nparks.gov.sg/wildlife/encountering-wildlife/other-birds/asian-koels/",
+      "locator": "AVS Singapore, Appearance and Behaviour"
+    },
+    "F2": {
+      "level": "observed",
+      "claim": "Một kiểu gọi có hai nốt, có thể nhanh và cao dần. Loài này còn có những âm khác.",
+      "url": "https://avifauna.hkbws.org.hk/species/0040/005200",
+      "locator": "Hong Kong Bird Watching Society, Vocalisations"
+    },
+    "F3": {
+      "level": "folk",
+      "claim": "Một cách giải thích dân gian liên hệ tên tiếng Việt với âm người nghe được.",
+      "url": "https://thethaovanhoa.vn/ngam-ngoi-cuoi-tuan-tieng-chim-tu-hu-2010030606485942.htm",
+      "locator": "Đỗ Đức, Tiếng chim tu hú, 2010, đoạn mở. Chỉ dùng về cách gọi."
+    },
+    "F4": {
+      "level": "supported",
+      "claim": "Chim trống gọi trong mùa sinh sản để thu hút bạn tình và giữ lãnh thổ.",
+      "url": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/birds/other-birds/asian-koel/",
+      "locator": "NParks, Asian Koel, About. Nguồn ghi tên đồng nghĩa Eudynamys scolopacea."
+    }
+  }
+}

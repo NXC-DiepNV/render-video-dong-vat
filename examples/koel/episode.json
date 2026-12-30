@@ -1,0 +1,274 @@
+{
+  "format": "wildlife-2d-v2",
+  "title": "Tại sao chim tu hú có tên như vậy?",
+  "species": "Eudynamys scolopaceus",
+  "answer": "Theo một cách lý giải dân gian, tên gọi gợi lại cách người Việt nghe một cặp âm của chim.",
+  "habitat": "Vườn cây, sáng sớm",
+  "facts": {
+    "F1": {
+      "level": "observed",
+      "claim": "Con trống đuôi dài, mắt đỏ, lông đen ánh xanh, mỏ xanh nhạt. Có thể nghe trước khi nhìn thấy.",
+      "url": "https://avs.nparks.gov.sg/wildlife/encountering-wildlife/other-birds/asian-koels/",
+      "locator": "AVS Singapore, Appearance and Behaviour"
+    },
+    "F2": {
+      "level": "observed",
+      "claim": "Một kiểu gọi có hai nốt, có thể nhanh và cao dần. Loài này còn có những âm khác.",
+      "url": "https://avifauna.hkbws.org.hk/species/0040/005200",
+      "locator": "Hong Kong Bird Watching Society, Vocalisations"
+    },
+    "F3": {
+      "level": "folk",
+      "claim": "Một cách giải thích dân gian liên hệ tên tiếng Việt với âm người nghe được.",
+      "url": "https://thethaovanhoa.vn/ngam-ngoi-cuoi-tuan-tieng-chim-tu-hu-2010030606485942.htm",
+      "locator": "Đỗ Đức, Tiếng chim tu hú, 2010, đoạn mở. Chỉ dùng về cách gọi."
+    },
+    "F4": {
+      "level": "supported",
+      "claim": "Chim trống gọi trong mùa sinh sản để thu hút bạn tình và giữ lãnh thổ.",
+      "url": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/birds/other-birds/asian-koel/",
+      "locator": "NParks, Asian Koel, About. Nguồn ghi tên đồng nghĩa Eudynamys scolopacea."
+    }
+  },
+  "scenes": [
+    {
+      "id": "01",
+      "view": "wide",
+      "join": "open",
+      "start": "Vườn cây sớm",
+      "end": "Cành nghiêng",
+      "action": "Toàn vườn, bóng chim trên cành",
+      "facts": [
+        "F1",
+        "F3"
+      ],
+      "lines": [
+        "Vì sao chim",
+        "*tu hú*",
+        "có tên như vậy?",
+        "Nghe tên nó,",
+        "bạn đoán thử coi."
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "seconds": 6
+    },
+    {
+      "id": "02",
+      "view": "wide",
+      "join": "match",
+      "start": "Cành nghiêng",
+      "end": "Chim lộ rõ",
+      "action": "Lia theo cành qua các tán lá",
+      "facts": [
+        "F1"
+      ],
+      "lines": [
+        "Trong vườn cây,",
+        "nhiều khi mình",
+        "nghe tiếng trước,",
+        "rồi mới tìm ra chim."
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "seconds": 6
+    },
+    {
+      "id": "03",
+      "view": "medium",
+      "join": "match",
+      "start": "Chim lộ rõ",
+      "end": "Đầu hơi ngẩng",
+      "action": "Lộ đầy đủ mắt, mỏ và đuôi",
+      "facts": [
+        "F1"
+      ],
+      "lines": [
+        "Đây nè.",
+        "Con trống mắt đỏ,",
+        "đuôi dài thượt,",
+        "lông đen *ánh xanh.*"
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "label": "Eudynamys scolopaceus",
+      "seconds": 5
+    },
+    {
+      "id": "04",
+      "view": "diagram",
+      "join": "match",
+      "start": "Đầu hơi ngẩng",
+      "end": "Một cặp âm",
+      "action": "Hai nhịp mỏ mở theo cặp",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Coi cái mỏ.",
+        "Có một kiểu gọi,",
+        "cứ *hai nốt*",
+        "đi liền nhau."
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "label": "Mô phỏng nhịp gọi",
+      "seconds": 5
+    },
+    {
+      "id": "05",
+      "view": "diagram",
+      "join": "match",
+      "start": "Một cặp âm",
+      "end": "Lặp nhịp",
+      "action": "Hai chấm theo pha mở mỏ",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Mỗi chấm ở đây",
+        "thay cho một nốt.",
+        "Hết một cặp,",
+        "lại tới *một cặp.*"
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "label": "Mô phỏng nhịp gọi",
+      "seconds": 5
+    },
+    {
+      "id": "06",
+      "view": "diagram",
+      "join": "match",
+      "start": "Lặp nhịp",
+      "end": "Xong sơ đồ",
+      "action": "Cho thấy các cặp nhịp lặp lại",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Có khi nó gọi",
+        "nhanh dần, cao dần.",
+        "Nếu tả bằng lời,",
+        "bạn nghe ra gì?"
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "label": "Mô phỏng nhịp gọi",
+      "seconds": 6
+    },
+    {
+      "id": "07",
+      "view": "wide",
+      "join": "match",
+      "start": "Xong sơ đồ",
+      "end": "Toàn cành",
+      "action": "Trở lại toàn cảnh khu vườn",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Ở mình,",
+        "có người nghe ra",
+        "hai tiếng quen lắm.",
+        "*Tu hú.*"
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "seconds": 5
+    },
+    {
+      "id": "08",
+      "view": "wide",
+      "join": "match",
+      "start": "Toàn cành",
+      "end": "Lá rung",
+      "action": "Lá rung phía trước cành",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Theo một cách kể",
+        "*dân gian,*",
+        "người ta lấy luôn",
+        "tiếng đó",
+        "đặt tên cho chim."
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "seconds": 6
+    },
+    {
+      "id": "09",
+      "view": "medium",
+      "join": "match",
+      "start": "Lá rung",
+      "end": "Chim nghiêng đầu",
+      "action": "Đổi hướng đầu, chim vẫn trên cành",
+      "facts": [
+        "F2",
+        "F3"
+      ],
+      "lines": [
+        "Mà nó đâu chỉ",
+        "có mỗi kiểu kêu đó.",
+        "Cái tên gợi lại",
+        "một âm mình nhớ."
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "seconds": 6
+    },
+    {
+      "id": "10",
+      "view": "medium",
+      "join": "match",
+      "start": "Chim nghiêng đầu",
+      "end": "Ngẩng mỏ",
+      "action": "Trống rướn cổ trên cành",
+      "facts": [
+        "F4"
+      ],
+      "lines": [
+        "Vậy con trống",
+        "gọi ai?",
+        "Đến mùa sinh sản,",
+        "tiếng gọi của nó"
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "seconds": 5
+    },
+    {
+      "id": "11",
+      "view": "wide",
+      "join": "match",
+      "start": "Ngẩng mỏ",
+      "end": "Lùi ra xa",
+      "action": "Lùi ra để thấy cành cây và lãnh thổ",
+      "facts": [
+        "F4"
+      ],
+      "lines": [
+        "giúp thu hút",
+        "*bạn tình*",
+        "và góp phần",
+        "giữ lãnh thổ."
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "seconds": 5
+    },
+    {
+      "id": "12",
+      "view": "wide",
+      "join": "match",
+      "start": "Lùi ra xa",
+      "end": "Vườn cây sớm",
+      "action": "Khép vòng bằng vườn cây ban đầu",
+      "facts": [
+        "F3",
+        "F4"
+      ],
+      "lines": [
+        "Con chim gọi",
+        "để tìm bạn,",
+        "giữ chỗ.",
+        "Mình nghe thành",
+        "*tên của nó.*"
+      ],
+      "sfx": "Gió qua lá cây, không dùng tiếng gọi giả",
+      "seconds": 6
+    }
+  ],
+  "duration_s": 66
+}

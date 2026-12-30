@@ -1,0 +1,173 @@
+[Script Info]
+Title: Wildlife 2D
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Note,Inter,68,&H00F1FBFF,&H00FFFFFF,&H00243E3B,&H00243E3B,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:34.00,0:00:40.00,Note,,0,0,0,,{\an5\pos(540,246)\fs52\b900\bord9\shad2\3c&H100907&\1c&HF7FCFF&}Mô phỏng
+Dialogue: 1,0:00:40.00,0:00:46.50,Note,,0,0,0,,{\an5\pos(540,246)\fs52\b900\bord9\shad2\3c&H100907&\1c&HF7FCFF&}Mô phỏng
+Dialogue: 1,0:00:52.50,0:00:58.50,Note,,0,0,0,,{\an5\pos(540,246)\fs52\b900\bord9\shad2\3c&H100907&\1c&HF7FCFF&}Mô phỏng · Tua nhanh
+Dialogue: 1,0:01:02.60,0:01:05.50,Note,,0,0,0,,{\an5\pos(540,246)\fs108\b900\bord9\shad2\3c&H100907&\1c&H41D7FF&}1–2 tuần
+Dialogue: 1,0:00:00.00,0:00:01.37,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Cá rô phi vằn
+Dialogue: 2,0:00:00.00,0:00:01.37,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Cá rô phi vằn
+Dialogue: 1,0:00:01.37,0:00:02.40,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}bé xíu này{\1c&HFAFEFF&}
+Dialogue: 2,0:00:01.37,0:00:02.40,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}bé xíu này{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:02.40,0:00:03.60,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}lạ lắm nghen.
+Dialogue: 2,0:00:02.40,0:00:03.60,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}lạ lắm nghen.
+Dialogue: 1,0:00:03.60,0:00:04.63,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Thấy cái miệng
+Dialogue: 2,0:00:03.60,0:00:04.63,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Thấy cái miệng
+Dialogue: 1,0:00:04.63,0:00:05.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}bự chảng…
+Dialogue: 2,0:00:04.63,0:00:05.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}bự chảng…
+Dialogue: 1,0:00:05.50,0:00:06.57,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Nó chẳng né.
+Dialogue: 2,0:00:05.50,0:00:06.57,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Nó chẳng né.
+Dialogue: 1,0:00:06.57,0:00:07.63,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Bơi thẳng tới.
+Dialogue: 2,0:00:06.57,0:00:07.63,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Bơi thẳng tới.
+Dialogue: 1,0:00:07.63,0:00:08.37,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Rồi…
+Dialogue: 2,0:00:07.63,0:00:08.37,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Rồi…
+Dialogue: 1,0:00:08.37,0:00:09.13,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}mất tiêu!{\1c&HFAFEFF&}
+Dialogue: 2,0:00:08.37,0:00:09.13,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}mất tiêu!{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:09.13,0:00:10.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Bị nuốt rồi hả?
+Dialogue: 2,0:00:09.13,0:00:10.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Bị nuốt rồi hả?
+Dialogue: 1,0:00:10.50,0:00:11.43,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Khoan.
+Dialogue: 2,0:00:10.50,0:00:11.43,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Khoan.
+Dialogue: 1,0:00:11.43,0:00:12.80,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Coi kỹ nè.
+Dialogue: 2,0:00:11.43,0:00:12.80,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Coi kỹ nè.
+Dialogue: 1,0:00:12.80,0:00:14.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Nó lại bơi ra!
+Dialogue: 2,0:00:12.80,0:00:14.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Nó lại bơi ra!
+Dialogue: 1,0:00:14.50,0:00:15.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}Còn nguyên.{\1c&HFAFEFF&}
+Dialogue: 2,0:00:14.50,0:00:15.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}Còn nguyên.{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:15.50,0:00:16.57,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Muốn biết sao,
+Dialogue: 2,0:00:15.50,0:00:16.57,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Muốn biết sao,
+Dialogue: 1,0:00:16.57,0:00:17.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}coi lại hồi
+Dialogue: 2,0:00:16.57,0:00:17.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}coi lại hồi
+Dialogue: 1,0:00:17.50,0:00:18.43,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}nó còn là
+Dialogue: 2,0:00:17.50,0:00:18.43,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}nó còn là
+Dialogue: 1,0:00:18.43,0:00:19.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}cái trứng.{\1c&HFAFEFF&}
+Dialogue: 2,0:00:18.43,0:00:19.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}cái trứng.{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:19.20,0:00:20.13,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Cá bố đào
+Dialogue: 2,0:00:19.20,0:00:20.13,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Cá bố đào
+Dialogue: 1,0:00:20.13,0:00:21.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}một hõm dưới đáy.
+Dialogue: 2,0:00:20.13,0:00:21.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}một hõm dưới đáy.
+Dialogue: 1,0:00:21.50,0:00:22.90,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Cá mẹ bơi vô,
+Dialogue: 2,0:00:21.50,0:00:22.90,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Cá mẹ bơi vô,
+Dialogue: 1,0:00:22.90,0:00:24.27,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}đẻ trứng xuống đó.
+Dialogue: 2,0:00:22.90,0:00:24.27,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}đẻ trứng xuống đó.
+Dialogue: 1,0:00:24.27,0:00:25.37,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Vừa đẻ xong,
+Dialogue: 2,0:00:24.27,0:00:25.37,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Vừa đẻ xong,
+Dialogue: 1,0:00:25.37,0:00:26.60,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}cá bố bơi tới
+Dialogue: 2,0:00:25.37,0:00:26.60,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}cá bố bơi tới
+Dialogue: 1,0:00:26.60,0:00:28.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}thụ tinh cho trứng.{\1c&HFAFEFF&}
+Dialogue: 2,0:00:26.60,0:00:28.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}thụ tinh cho trứng.{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:28.00,0:00:29.27,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Tới lượt cá mẹ.
+Dialogue: 2,0:00:28.00,0:00:29.27,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Tới lượt cá mẹ.
+Dialogue: 1,0:00:29.27,0:00:30.30,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Nó cúi xuống.
+Dialogue: 2,0:00:29.27,0:00:30.30,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Nó cúi xuống.
+Dialogue: 1,0:00:30.30,0:00:31.30,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Gom một mớ.
+Dialogue: 2,0:00:30.30,0:00:31.30,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Gom một mớ.
+Dialogue: 1,0:00:31.30,0:00:32.30,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Thêm một mớ.
+Dialogue: 2,0:00:31.30,0:00:32.30,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Thêm một mớ.
+Dialogue: 1,0:00:32.30,0:00:33.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Ủa,
+Dialogue: 2,0:00:32.30,0:00:33.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Ủa,
+Dialogue: 1,0:00:33.00,0:00:34.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}hết sạch trứng?{\1c&HFAFEFF&}
+Dialogue: 2,0:00:33.00,0:00:34.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}hết sạch trứng?{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:34.00,0:00:35.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Ổ trứng đi rồi.
+Dialogue: 2,0:00:34.00,0:00:35.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Ổ trứng đi rồi.
+Dialogue: 1,0:00:35.50,0:00:36.97,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Đi theo cá mẹ.
+Dialogue: 2,0:00:35.50,0:00:36.97,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Đi theo cá mẹ.
+Dialogue: 1,0:00:36.97,0:00:38.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Nó giữ trứng
+Dialogue: 2,0:00:36.97,0:00:38.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Nó giữ trứng
+Dialogue: 1,0:00:38.00,0:00:39.13,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}ngay trong miệng
+Dialogue: 2,0:00:38.00,0:00:39.13,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}ngay trong miệng
+Dialogue: 1,0:00:39.13,0:00:40.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}để {\1c&H41D7FF&}ấp.{\1c&HFAFEFF&}
+Dialogue: 2,0:00:39.13,0:00:40.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}để {\1c&H41D7FF&\3c&H41D7FF&}ấp.{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:40.00,0:00:41.10,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Nhìn dưới cằm nè.
+Dialogue: 2,0:00:40.00,0:00:41.10,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Nhìn dưới cằm nè.
+Dialogue: 1,0:00:41.10,0:00:42.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Mỗi lần đảo trứng,
+Dialogue: 2,0:00:41.10,0:00:42.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Mỗi lần đảo trứng,
+Dialogue: 1,0:00:42.20,0:00:43.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}mấy quả sát mang
+Dialogue: 2,0:00:42.20,0:00:43.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}mấy quả sát mang
+Dialogue: 1,0:00:43.20,0:00:44.07,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}dạt ra trước.{\1c&HFAFEFF&}
+Dialogue: 2,0:00:43.20,0:00:44.07,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}dạt ra trước.{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:44.07,0:00:45.17,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Có lẽ nhờ vậy,
+Dialogue: 2,0:00:44.07,0:00:45.17,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Có lẽ nhờ vậy,
+Dialogue: 1,0:00:45.17,0:00:46.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}trứng bớt dồn ở mang.
+Dialogue: 2,0:00:45.17,0:00:46.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}trứng bớt dồn ở mang.
+Dialogue: 1,0:00:46.50,0:00:47.90,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Miệng bận ấp trứng,
+Dialogue: 2,0:00:46.50,0:00:47.90,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Miệng bận ấp trứng,
+Dialogue: 1,0:00:47.90,0:00:49.27,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}ăn kiểu gì ta?
+Dialogue: 2,0:00:47.90,0:00:49.27,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}ăn kiểu gì ta?
+Dialogue: 1,0:00:49.27,0:00:50.93,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Cá mẹ ăn ít lắm.
+Dialogue: 2,0:00:49.27,0:00:50.93,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Cá mẹ ăn ít lắm.
+Dialogue: 1,0:00:50.93,0:00:51.70,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Có khi
+Dialogue: 2,0:00:50.93,0:00:51.70,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Có khi
+Dialogue: 1,0:00:51.70,0:00:52.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}nhịn luôn.{\1c&HFAFEFF&}
+Dialogue: 2,0:00:51.70,0:00:52.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}nhịn luôn.{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:52.50,0:00:53.27,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Trứng nở.
+Dialogue: 2,0:00:52.50,0:00:53.27,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Trứng nở.
+Dialogue: 1,0:00:53.27,0:00:54.83,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Cá con còn ở đó,
+Dialogue: 2,0:00:53.27,0:00:54.83,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Cá con còn ở đó,
+Dialogue: 1,0:00:54.83,0:00:55.73,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}sống nhờ túi
+Dialogue: 2,0:00:54.83,0:00:55.73,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}sống nhờ túi
+Dialogue: 1,0:00:55.73,0:00:57.03,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}noãn hoàng dưới bụng.
+Dialogue: 2,0:00:55.73,0:00:57.03,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}noãn hoàng dưới bụng.
+Dialogue: 1,0:00:57.03,0:00:57.73,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Túi ấy
+Dialogue: 2,0:00:57.03,0:00:57.73,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Túi ấy
+Dialogue: 1,0:00:57.73,0:00:58.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}nhỏ dần.{\1c&HFAFEFF&}
+Dialogue: 2,0:00:57.73,0:00:58.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}nhỏ dần.{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:00:58.50,0:00:59.97,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Khi túi ấy tiêu hết,
+Dialogue: 2,0:00:58.50,0:00:59.97,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Khi túi ấy tiêu hết,
+Dialogue: 1,0:00:59.97,0:01:01.40,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}đám nhỏ mới bơi ra.
+Dialogue: 2,0:00:59.97,0:01:01.40,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}đám nhỏ mới bơi ra.
+Dialogue: 1,0:01:01.40,0:01:02.60,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Tính từ lúc ấp,
+Dialogue: 2,0:01:01.40,0:01:02.60,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Tính từ lúc ấp,
+Dialogue: 1,0:01:02.60,0:01:04.03,Note,,0,0,0,,{\an5\pos(540,1354)\fs88\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}chừng {\1c&H41D7FF&}một đến hai tuần,{\1c&HFAFEFF&}
+Dialogue: 2,0:01:02.60,0:01:04.03,Note,,0,0,0,,{\an5\pos(540,1354)\fs88\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}chừng {\1c&H41D7FF&\3c&H41D7FF&}một đến hai tuần,{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:01:04.03,0:01:05.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}tùy nước ấm hay mát.
+Dialogue: 2,0:01:04.03,0:01:05.50,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}tùy nước ấm hay mát.
+Dialogue: 1,0:01:05.50,0:01:06.67,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Đang bơi ngon lành,
+Dialogue: 2,0:01:05.50,0:01:06.67,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Đang bơi ngon lành,
+Dialogue: 1,0:01:06.67,0:01:07.73,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}một con cá lạ
+Dialogue: 2,0:01:06.67,0:01:07.73,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}một con cá lạ
+Dialogue: 1,0:01:07.73,0:01:08.90,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}lù lù hiện ra.{\1c&HFAFEFF&}
+Dialogue: 2,0:01:07.73,0:01:08.90,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}lù lù hiện ra.{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:01:08.90,0:01:10.07,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Cá mẹ phóng tới,
+Dialogue: 2,0:01:08.90,0:01:10.07,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Cá mẹ phóng tới,
+Dialogue: 1,0:01:10.07,0:01:11.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}đuổi nó đi.
+Dialogue: 2,0:01:10.07,0:01:11.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}đuổi nó đi.
+Dialogue: 1,0:01:11.00,0:01:12.30,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Đám nhỏ tản ra,
+Dialogue: 2,0:01:11.00,0:01:12.30,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Đám nhỏ tản ra,
+Dialogue: 1,0:01:12.30,0:01:13.33,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}rồi quay đầu.
+Dialogue: 2,0:01:12.30,0:01:13.33,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}rồi quay đầu.
+Dialogue: 1,0:01:13.33,0:01:14.67,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Từng con, từng con
+Dialogue: 2,0:01:13.33,0:01:14.67,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Từng con, từng con
+Dialogue: 1,0:01:14.67,0:01:15.97,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}chui vào miệng mẹ.{\1c&HFAFEFF&}
+Dialogue: 2,0:01:14.67,0:01:15.97,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}chui vào miệng mẹ.{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:01:15.97,0:01:17.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Còn một đứa…
+Dialogue: 2,0:01:15.97,0:01:17.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Còn một đứa…
+Dialogue: 1,0:01:17.00,0:01:18.17,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Nhớ nó hông?
+Dialogue: 2,0:01:17.00,0:01:18.17,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Nhớ nó hông?
+Dialogue: 1,0:01:18.17,0:01:19.33,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Tưởng bị ăn.
+Dialogue: 2,0:01:18.17,0:01:19.33,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Tưởng bị ăn.
+Dialogue: 1,0:01:19.33,0:01:20.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Ai dè…
+Dialogue: 2,0:01:19.33,0:01:20.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Ai dè…
+Dialogue: 1,0:01:20.20,0:01:21.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}vô miệng mẹ
+Dialogue: 2,0:01:20.20,0:01:21.20,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}vô miệng mẹ
+Dialogue: 1,0:01:21.20,0:01:22.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}trốn!{\1c&HFAFEFF&}
+Dialogue: 2,0:01:21.20,0:01:22.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}trốn!{\1c&HFAFEFF&\3c&HFAFEFF&}
+Dialogue: 1,0:01:22.00,0:01:23.23,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Yên rồi.
+Dialogue: 2,0:01:22.00,0:01:23.23,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Yên rồi.
+Dialogue: 1,0:01:23.23,0:01:25.33,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Cái cửa lại mở.
+Dialogue: 2,0:01:23.23,0:01:25.33,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Cái cửa lại mở.
+Dialogue: 1,0:01:25.33,0:01:26.77,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}Và nguyên bầy
+Dialogue: 2,0:01:25.33,0:01:26.77,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}Và nguyên bầy
+Dialogue: 1,0:01:26.77,0:01:28.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord12\shad3\4c&H0C0705&}{\1c&H41D7FF&}ùa ra.{\1c&HFAFEFF&}
+Dialogue: 2,0:01:26.77,0:01:28.00,Note,,0,0,0,,{\an5\pos(540,1354)\fs91\b900\3c&H0C0705&\1c&HFAFEFF&\bord1.7\shad0\3c&HFAFEFF&}{\1c&H41D7FF&\3c&H41D7FF&}ùa ra.{\1c&HFAFEFF&\3c&HFAFEFF&}

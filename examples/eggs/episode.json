@@ -1,0 +1,292 @@
+{
+  "format": "wildlife-2d-v2",
+  "title": "Cá rô phi mẹ ngậm đầy trứng thì ăn bằng cách nào?",
+  "species": "Oreochromis niloticus",
+  "habitat": "Ven ao nước ngọt, một vạt cỏ ngập cạnh chỗ đáy nông. Câu chuyện tái hiện, thời gian rút gọn.",
+  "answer": "Trong thời gian ấp trứng và giữ con non, cá mẹ ăn ít hoặc có thể nhịn ăn.",
+  "facts": {
+    "F1": {
+      "level": "observed",
+      "claim": "Rô phi vằn ở vùng nước nông. Đuôi có nhiều vạch sẫm.",
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
+      "locator": "FAO, Oreochromis niloticus, Morphological features và Habitat and biology."
+    },
+    "F2": {
+      "level": "observed",
+      "claim": "Con đực đào hõm làm tổ. Con cái đẻ vào tổ, thu trứng vào miệng sau khi trứng được thụ tinh rồi rời đi.",
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
+      "locator": "FAO, Habitat and biology, breeding process."
+    },
+    "F3": {
+      "level": "observed",
+      "claim": "Cá mẹ ấp trứng và giữ con sau khi nở tới khi tiêu hết noãn hoàng. Cả quá trình khoảng một đến hai tuần tùy nhiệt độ. Cá mẹ ăn rất ít hoặc nhịn ăn trong khi ấp.",
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
+      "locator": "FAO, Habitat and biology, incubating and brooding."
+    },
+    "F4": {
+      "level": "supported",
+      "claim": "Khi đảo trứng, những trứng gần mang dịch về phía trước. Hiện tượng này có thể giúp trứng không dồn sát mang.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27207955/",
+      "locator": "Van Wassenbergh và cộng sự (2016), Kinematics of mouthbrooding in Oreochromis niloticus, Abstract, quan sát bằng tia X và giả thuyết chức năng."
+    },
+    "F5": {
+      "level": "observed",
+      "claim": "Cá con sau khi được thả ra có thể bơi lại vào miệng mẹ khi gặp nguy hiểm.",
+      "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_niletilapia.htm",
+      "locator": "FAO, Habitat and biology, fry after release."
+    },
+    "F6": {
+      "level": "observed",
+      "claim": "Trong quan sát cá mẹ đang giữ con, sau khi đuổi kẻ xâm nhập, cá mẹ thu đàn con vào miệng.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631236/",
+      "locator": "Behaviours Associated with Acoustic Communication in Nile Tilapia (2013), d) Acoustic behaviour during female parental care."
+    }
+  },
+  "scenes": [
+    {
+      "id": "01",
+      "view": "wide",
+      "join": "open",
+      "start": "Bãi cát",
+      "action": "Cá bố hớt bùn ở đáy, để lộ hõm nông. Nó bơi sang phải.",
+      "end": "Hõm cát",
+      "sfx": "Cát sột soạt",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "lines": [
+        "Cá rô phi vằn",
+        "đào một cái ổ.",
+        "Lát nữa cá mẹ",
+        "sẽ mang cả ổ",
+        "đi đâu ta?"
+      ],
+      "seconds": 6
+    },
+    {
+      "id": "02",
+      "view": "medium",
+      "join": "scene",
+      "start": "Hõm cát",
+      "action": "Mẹ đẻ vào hõm rồi rời khung, bố lướt qua trứng.",
+      "end": "Trứng nằm trong hõm",
+      "sfx": "Rì rào thấp",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Cá bố đào xong,",
+        "cá mẹ bơi vô đẻ.",
+        "Rồi cá bố tới",
+        "*thụ tinh cho trứng.*"
+      ],
+      "seconds": 6.5
+    },
+    {
+      "id": "03",
+      "view": "medium",
+      "join": "match",
+      "start": "Trứng nằm trong hõm",
+      "action": "Mẹ thu từng cụm trứng vào miệng. Máy nán trên hõm vừa trống.",
+      "end": "Hõm trống",
+      "sfx": "Hai lượt hút nước",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Cá mẹ cúi đầu.",
+        "Gom một lượt.",
+        "Rồi thêm lượt nữa.",
+        "Ổ trứng",
+        "*biến đâu rồi?*"
+      ],
+      "seconds": 6
+    },
+    {
+      "id": "04",
+      "view": "diagram",
+      "join": "scene",
+      "start": "Hàm đầy",
+      "action": "Mở mặt cắt trên đầu cá mẹ để thấy trứng nằm trong khoang miệng.",
+      "end": "Lộ trứng",
+      "sfx": "Chuyển sang âm nước kín",
+      "facts": [
+        "F2",
+        "F3"
+      ],
+      "lines": [
+        "Thì ra nó",
+        "đang *ấp trứng*",
+        "ngay trong miệng.",
+        "Vậy còn chỗ đâu",
+        "để ăn?"
+      ],
+      "seconds": 6,
+      "label": "Mô phỏng"
+    },
+    {
+      "id": "05",
+      "view": "diagram",
+      "join": "match",
+      "start": "Lộ trứng",
+      "action": "Sàn miệng hạ, cụm trứng sau dồn về trước rồi ổn định.",
+      "end": "Trứng phía trước",
+      "sfx": "Hai nhịp nước đảo",
+      "facts": [
+        "F4"
+      ],
+      "lines": [
+        "Nhìn cằm nó nè.",
+        "Khi nó đảo trứng,",
+        "mấy quả gần mang",
+        "*dịch ra trước.*"
+      ],
+      "seconds": 6.5,
+      "label": "Mô phỏng"
+    },
+    {
+      "id": "06",
+      "view": "medium",
+      "join": "scene",
+      "start": "Cá mẹ ngậm trứng",
+      "action": "Khép mặt cắt. Mẹ bơi qua cụm lá trong ánh nước, giữ miệng đầy.",
+      "end": "Bóng qua lá",
+      "sfx": "Tiếng nước nền nhẹ",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Miệng bận vậy,",
+        "cá mẹ ăn ít lắm.",
+        "Có khi nó còn",
+        "*nhịn ăn.*"
+      ],
+      "seconds": 6
+    },
+    {
+      "id": "07",
+      "view": "diagram",
+      "join": "scene",
+      "start": "Trứng trong miệng",
+      "action": "Qua thời gian, trứng nở thành cá non mang túi noãn hoàng, túi nhỏ dần.",
+      "end": "Đàn non trong miệng",
+      "sfx": "Bọt nổi thưa",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Trứng nở rồi,",
+        "miệng vẫn chưa rảnh.",
+        "Cá con còn mang",
+        "túi noãn hoàng",
+        "ở dưới bụng."
+      ],
+      "seconds": 6,
+      "label": "Mô phỏng · Tua nhanh"
+    },
+    {
+      "id": "08",
+      "view": "wide",
+      "join": "scene",
+      "start": "Cá mẹ ở bờ cỏ",
+      "action": "Đàn con bơi ra thành nhóm. Cá mẹ giữ vị trí cạnh tán lá nổi.",
+      "end": "Đàn con phía phải",
+      "sfx": "Bọt nước xòe",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Tiêu hết túi đó,",
+        "cá con mới ra.",
+        "Từ lúc ấp tới đây,",
+        "chừng *một hai tuần,*",
+        "tùy nhiệt độ nước."
+      ],
+      "seconds": 7,
+      "label": "1–2 tuần"
+    },
+    {
+      "id": "09",
+      "view": "wide",
+      "join": "match",
+      "start": "Đàn con phía phải",
+      "action": "Cá lạ vào từ mép phải, cá mẹ lao tới đẩy lui.",
+      "end": "Cá lạ rút đi",
+      "sfx": "Nén âm rồi vụt nước",
+      "facts": [
+        "F5",
+        "F6"
+      ],
+      "lines": [
+        "Vừa bơi ra,",
+        "một con cá lạ",
+        "lại sấn tới.",
+        "Cá mẹ lao ra",
+        "*đuổi đi.*"
+      ],
+      "seconds": 5.5
+    },
+    {
+      "id": "10",
+      "view": "medium",
+      "join": "scene",
+      "start": "Cỏ bên phải",
+      "action": "Cá con bơi vào. Con cuối cùng dừng ở mép cỏ, đặt về bố cục mở.",
+      "end": "Cá non đối diện miệng",
+      "sfx": "Vài bọt nhỏ, nền lắng",
+      "facts": [
+        "F5",
+        "F6"
+      ],
+      "lines": [
+        "Cả bầy quay đầu.",
+        "Mỗi đứa chui vào",
+        "miệng mẹ.",
+        "Kìa, còn sót",
+        "*một đứa!*"
+      ],
+      "seconds": 6
+    },
+    {
+      "id": "11",
+      "view": "medium",
+      "join": "match",
+      "start": "Cá non đối diện miệng",
+      "action": "Con non cuối cùng bơi vào miệng cá mẹ.",
+      "end": "Hàm khép",
+      "sfx": "Khớp hiệu ứng mở, ngắt một nhịp",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Nó cũng vô nốt.",
+        "Vậy là",
+        "cái miệng ấy",
+        "lại *đầy.*"
+      ],
+      "seconds": 5
+    },
+    {
+      "id": "12",
+      "view": "wide",
+      "join": "match",
+      "start": "Hàm khép",
+      "action": "Kéo máy về bờ cỏ. Đàn con lại bơi ra, con sát cỏ rẽ ra khỏi đàn.",
+      "end": "Đàn con ra ngoài",
+      "sfx": "Gợn nước, rồi tan dần",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Yên rồi.",
+        "Cá mẹ mở miệng.",
+        "Hồi nãy là trứng,",
+        "giờ bơi ra",
+        "*cả đàn cá con.*"
+      ],
+      "seconds": 6
+    }
+  ],
+  "duration_s": 72.5
+}

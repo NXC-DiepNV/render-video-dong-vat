@@ -1,0 +1,366 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kịch bản động vật 2D · story",
+  "description": "Dữ liệu AI chuyển cho bộ lập lịch. Kiểm tra tiếp số khung, nguồn tham chiếu, nhịp đọc và trạng thái nối bằng mã. Tạo hình được quản lý riêng.",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "wildlife-2d-v2"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "allOf": [
+        {
+          "pattern": "\\S"
+        },
+        {
+          "not": {
+            "pattern": "[{}\\\\\\x00-\\x1F]"
+          }
+        }
+      ]
+    },
+    "species": {
+      "type": "string",
+      "minLength": 1,
+      "allOf": [
+        {
+          "pattern": "\\S"
+        },
+        {
+          "not": {
+            "pattern": "[{}\\\\\\x00-\\x1F]"
+          }
+        }
+      ]
+    },
+    "habitat": {
+      "type": "string",
+      "minLength": 1,
+      "allOf": [
+        {
+          "pattern": "\\S"
+        },
+        {
+          "not": {
+            "pattern": "[{}\\\\\\x00-\\x1F]"
+          }
+        }
+      ]
+    },
+    "answer": {
+      "type": "string",
+      "minLength": 1,
+      "allOf": [
+        {
+          "pattern": "\\S"
+        },
+        {
+          "not": {
+            "pattern": "[{}\\\\\\x00-\\x1F]"
+          }
+        }
+      ]
+    },
+    "duration_s": {
+      "type": "number",
+      "minimum": 60,
+      "maximum": 120
+    },
+    "max_scenes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16
+    },
+    "facts": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^F[1-9][0-9]*$"
+      },
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/fact"
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": {
+        "$ref": "#/$defs/scene"
+      },
+      "prefixItems": [
+        {
+          "$ref": "#/$defs/scene",
+          "properties": {
+            "id": {
+              "const": "01"
+            },
+            "view": {
+              "const": "wide"
+            },
+            "join": {
+              "const": "open"
+            }
+          }
+        }
+      ]
+    },
+    "episode_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "source_note": {
+      "type": "string",
+      "minLength": 1,
+      "allOf": [
+        {
+          "pattern": "\\S"
+        },
+        {
+          "not": {
+            "pattern": "[{}\\\\\\x00-\\x1F]"
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "format",
+    "title",
+    "species",
+    "habitat",
+    "answer",
+    "facts",
+    "scenes"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "properties": {
+        "claim": {
+          "type": "string",
+          "minLength": 1,
+          "allOf": [
+            {
+              "pattern": "\\S"
+            },
+            {
+              "not": {
+                "pattern": "[{}\\\\\\x00-\\x1F]"
+              }
+            }
+          ]
+        },
+        "level": {
+          "enum": [
+            "observed",
+            "supported",
+            "hypothesis",
+            "folk"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://[^/ ]+"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "allOf": [
+            {
+              "pattern": "\\S"
+            },
+            {
+              "not": {
+                "pattern": "[{}\\\\\\x00-\\x1F]"
+              }
+            }
+          ]
+        }
+      },
+      "required": [
+        "claim",
+        "level",
+        "url",
+        "locator"
+      ],
+      "additionalProperties": false
+    },
+    "scene": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(0[1-9]|1[0-6])$"
+        },
+        "view": {
+          "enum": [
+            "wide",
+            "medium",
+            "detail",
+            "diagram"
+          ]
+        },
+        "join": {
+          "enum": [
+            "open",
+            "match",
+            "scene"
+          ]
+        },
+        "start": {
+          "type": "string",
+          "minLength": 1,
+          "allOf": [
+            {
+              "pattern": "\\S"
+            },
+            {
+              "not": {
+                "pattern": "[{}\\\\\\x00-\\x1F]"
+              }
+            }
+          ]
+        },
+        "action": {
+          "type": "string",
+          "minLength": 1,
+          "allOf": [
+            {
+              "pattern": "\\S"
+            },
+            {
+              "not": {
+                "pattern": "[{}\\\\\\x00-\\x1F]"
+              }
+            }
+          ]
+        },
+        "end": {
+          "type": "string",
+          "minLength": 1,
+          "allOf": [
+            {
+              "pattern": "\\S"
+            },
+            {
+              "not": {
+                "pattern": "[{}\\\\\\x00-\\x1F]"
+              }
+            }
+          ]
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^F[1-9][0-9]*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "sfx": {
+          "type": "string",
+          "minLength": 1,
+          "allOf": [
+            {
+              "pattern": "\\S"
+            },
+            {
+              "not": {
+                "pattern": "[{}\\\\\\x00-\\x1F]"
+              }
+            }
+          ]
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "allOf": [
+              {
+                "pattern": "\\S"
+              },
+              {
+                "not": {
+                  "pattern": "[{}\\\\\\x00-\\x1F]"
+                }
+              }
+            ],
+            "maxLength": 29,
+            "pattern": "^[^*|]*(\\*[^*|]+\\*[^*|]*)?$"
+          },
+          "maxItems": 22
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "allOf": [
+            {
+              "pattern": "\\S"
+            },
+            {
+              "not": {
+                "pattern": "[{}\\\\\\x00-\\x1F]"
+              }
+            }
+          ],
+          "maxLength": 42,
+          "pattern": "^[^|*]+$"
+        },
+        "seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "cue_weights": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "view",
+        "join",
+        "start",
+        "action",
+        "end",
+        "facts",
+        "sfx",
+        "lines"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "view": {
+                "const": "diagram"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "label"
+            ],
+            "properties": {
+              "label": {
+                "pattern": "[Mm][Ôô] [Pp][Hh][Ỏỏ][Nn][Gg]"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

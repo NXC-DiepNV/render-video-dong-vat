@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "pack": "tilapia",
+  "pack_version": 1,
+  "shots": [
+    {
+      "id": "01",
+      "motion": "dig"
+    },
+    {
+      "id": "02",
+      "motion": "spawn"
+    },
+    {
+      "id": "03",
+      "motion": "gather"
+    },
+    {
+      "id": "04",
+      "motion": "reveal"
+    },
+    {
+      "id": "05",
+      "motion": "churn"
+    },
+    {
+      "id": "06",
+      "motion": "fast"
+    },
+    {
+      "id": "07",
+      "motion": "hatch"
+    },
+    {
+      "id": "08",
+      "motion": "release"
+    },
+    {
+      "id": "09",
+      "motion": "repel"
+    },
+    {
+      "id": "10",
+      "motion": "regroup"
+    },
+    {
+      "id": "11",
+      "motion": "shelter_again"
+    },
+    {
+      "id": "12",
+      "motion": "disperse"
+    }
+  ]
+}

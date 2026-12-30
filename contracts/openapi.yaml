@@ -1,0 +1,566 @@
+openapi: 3.1.0
+info:
+  title: Wildlife Studio Local
+  version: 1.1.0
+servers:
+- url: /api/v1
+paths:
+  /health:
+    get:
+      operationId: health
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Health'
+        default:
+          description: 400, 403, 404, 409, 416, 422, 429, 500 hoặc 503
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /runs:
+    get:
+      operationId: listRuns
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RunList'
+        default:
+          description: 400, 403, 404, 409, 416, 422, 429, 500 hoặc 503
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: cursor
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 100
+          default: 20
+    post:
+      operationId: createRun
+      responses:
+        '202':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Accepted'
+        default:
+          description: 400, 403, 404, 409, 416, 422, 429, 500 hoặc 503
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Request'
+  /runs/{run_id}:
+    get:
+      operationId: getRun
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Run'
+        default:
+          description: 400, 403, 404, 409, 416, 422, 429, 500 hoặc 503
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: run_id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+  /runs/{run_id}/events:
+    get:
+      operationId: listEvents
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Event'
+        default:
+          description: 400, 403, 404, 409, 416, 422, 429, 500 hoặc 503
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: run_id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: after
+        in: query
+        required: false
+        schema:
+          type: integer
+          minimum: 0
+          default: 0
+  /runs/{run_id}/cancel:
+    post:
+      operationId: cancelRun
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Run'
+        default:
+          description: 400, 403, 404, 409, 416, 422, 429, 500 hoặc 503
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: run_id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+  /runs/{run_id}/retry:
+    post:
+      operationId: retryRun
+      responses:
+        '202':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Accepted'
+        default:
+          description: 400, 403, 404, 409, 416, 422, 429, 500 hoặc 503
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: run_id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          format: uuid
+  /runs/{run_id}/scenes/{scene_id}:
+    patch:
+      operationId: reviseScene
+      responses:
+        '202':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Accepted'
+        default:
+          description: 400, 403, 404, 409, 416, 422, 429, 500 hoặc 503
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      parameters:
+      - name: run_id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: scene_id
+        in: path
+        required: true
+        schema:
+          type: string
+          pattern: ^(0[1-9]|1[0-6])$
+      - name: Idempotency-Key
+        in: header
+        required: true
+        schema:
+          type: string
+          format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Edit'
+  /runs/{run_id}/artifacts/{artifact_id}:
+    get:
+      operationId: download
+      responses:
+        '200':
+          description: File bytes. Supports Range for video.
+          content:
+            '*/*':
+              schema:
+                type: string
+                format: binary
+        default:
+          description: 400, 403, 404, 409, 416, 422, 429, 500 hoặc 503
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '206':
+          description: File bytes. Supports Range for video.
+          content:
+            '*/*':
+              schema:
+                type: string
+                format: binary
+      parameters:
+      - name: run_id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: artifact_id
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+      - name: Range
+        required: false
+        schema:
+          type: string
+        in: header
+components:
+  schemas:
+    Request:
+      type: object
+      properties:
+        title:
+          type: string
+          minLength: 1
+          maxLength: 200
+          pattern: \S
+      required:
+      - title
+      additionalProperties: false
+    State:
+      type: string
+      enum:
+      - queued
+      - researching
+      - writing
+      - planning
+      - previewing
+      - rendering
+      - muxing
+      - checking
+      - ready
+      - needs_sources
+      - needs_asset
+      - failed
+      - cancelling
+      - cancelled
+    Error:
+      type: object
+      properties:
+        code:
+          type: string
+        message:
+          type: string
+        stage:
+          type: string
+        scene_id:
+          type: string
+        retryable:
+          type: boolean
+        trace_id:
+          type: string
+        details:
+          type: object
+          additionalProperties: true
+      required:
+      - code
+      - message
+      - retryable
+      - trace_id
+      additionalProperties: false
+    Accepted:
+      type: object
+      properties:
+        run_id:
+          type: string
+          format: uuid
+        episode_id:
+          type: string
+          format: uuid
+        version:
+          type: integer
+        state:
+          $ref: '#/components/schemas/State'
+      required:
+      - run_id
+      - episode_id
+      - version
+      - state
+      additionalProperties: false
+    Artifact:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        kind:
+          type: string
+          enum:
+          - clean
+          - subtitled
+          - narration
+          - srt
+          - ass
+          - timeline
+          - sources
+          - episode
+          - direction
+          - proof
+          - draft
+          - shot
+          - ambience
+          - report
+          - bundle
+        scene_id:
+          type: string
+        size_bytes:
+          type: integer
+        sha256:
+          type: string
+        url:
+          type: string
+      required:
+      - id
+      - kind
+      - size_bytes
+      - sha256
+      - url
+      additionalProperties: false
+    Run:
+      type: object
+      properties:
+        parent_run_id: {type: string}
+        scenes:
+          type: array
+          items:
+            type: object
+            required: [id, first, stop, frames, motion, lines, action, facts, sfx]
+            properties:
+              id: {type: string}
+              first: {type: integer}
+              stop: {type: integer}
+              frames: {type: integer}
+              motion: {type: string}
+              lines: {type: array, items: {type: string}}
+              facts: {type: array, items: {type: string}}
+              action: {type: string}
+              sfx: {type: string}
+        research:
+          type: object
+          required: [species, answer, facts]
+          properties:
+            species: {type: string}
+            answer: {type: string}
+            facts:
+              type: object
+              additionalProperties:
+                type: object
+                required: [claim, url, locator, level]
+                properties:
+                  claim: {type: string}
+                  url: {type: string}
+                  locator: {type: string}
+                  level: {type: string}
+        evidence:
+          type: object
+          properties:
+            origin: {type: string}
+            sources: {type: array, items: {type: object}}
+        run_id:
+          type: string
+          format: uuid
+        episode_id:
+          type: string
+          format: uuid
+        version:
+          type: integer
+        title:
+          type: string
+        provider:
+          type: string
+        state:
+          $ref: '#/components/schemas/State'
+        progress:
+          type: integer
+          minimum: 0
+          maximum: 100
+        scene_id:
+          type: string
+        scene_count:
+          type: integer
+        duration_s:
+          type: number
+        error:
+          $ref: '#/components/schemas/Error'
+        created_at:
+          type: string
+          format: date-time
+        artifacts:
+          type: array
+          items:
+            $ref: '#/components/schemas/Artifact'
+      required:
+      - run_id
+      - episode_id
+      - version
+      - title
+      - provider
+      - state
+      - progress
+      - created_at
+      - artifacts
+      additionalProperties: false
+    RunList:
+      type: object
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/Run'
+        next_cursor:
+          type: string
+      required:
+      - items
+      additionalProperties: false
+    Event:
+      type: object
+      properties:
+        id:
+          type: integer
+        event_type:
+          type: string
+        payload:
+          type: object
+          additionalProperties: true
+      required:
+      - id
+      - event_type
+      - payload
+      additionalProperties: false
+    Edit:
+      type: object
+      properties:
+        force_render:
+          type: boolean
+          default: false
+        base_version:
+          type: integer
+          minimum: 1
+        lines:
+          type: array
+          items:
+            type: string
+            minLength: 1
+            maxLength: 29
+          minItems: 1
+          maxItems: 22
+        seconds:
+          type: number
+          minimum: 1
+          maximum: 20
+      required:
+      - base_version
+      - lines
+      additionalProperties: false
+    Health:
+      type: object
+      properties:
+        ai_worker: {type: boolean}
+        models: {type: array, items: {type: string}}
+        titles: {type: array, items: {type: string}}
+        catalog:
+          type: object
+          additionalProperties:
+            type: object
+            required: [species, habitat, version, motions]
+            properties:
+              species: {type: string}
+              version: {type: integer}
+              habitat: {type: string}
+              motions:
+                type: object
+                additionalProperties:
+                  type: object
+                  required: [action, view, ref_frames]
+                  properties:
+                    action: {type: string}
+                    view: {type: string}
+                    ref_frames: {type: integer}
+        status:
+          type: string
+          enum:
+          - ok
+          - degraded
+        database:
+          type: boolean
+        queue:
+          type: boolean
+        renderer:
+          type: boolean
+        provider:
+          type: string
+        configured:
+          type: boolean
+      required:
+      - status
+      - database
+      - queue
+      - renderer
+      - provider
+      - configured
+      additionalProperties: false

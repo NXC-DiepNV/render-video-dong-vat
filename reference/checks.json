@@ -1,0 +1,27 @@
+{
+  "stage": "render",
+  "technical_checks": "passed",
+  "manual_review": "sampled_frames_and_audio",
+  "outputs": [
+    {
+      "file": "clean.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 88.0,
+      "frames": 2640,
+      "audio": true
+    },
+    {
+      "file": "subtitled.mp4",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 88.0,
+      "frames": 2640,
+      "audio": true
+    }
+  ],
+  "decode": "passed",
+  "timing": "estimated_without_tts",
+  "captions": 77,
+  "scenes": 15
+}

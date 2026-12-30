@@ -1,0 +1,203 @@
+{
+  "pack": "tilapia",
+  "pack_version": 1,
+  "duration_s": 72.5,
+  "scenes": [
+    {
+      "motion": "dig",
+      "join": "open",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "lines": [
+        "Cá rô phi vằn",
+        "đào một cái ổ.",
+        "Lát nữa cá mẹ",
+        "sẽ mang cả ổ",
+        "đi đâu ta?"
+      ],
+      "seconds": 6,
+      "sfx": "Cát sột soạt"
+    },
+    {
+      "motion": "spawn",
+      "join": "scene",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Cá bố đào xong,",
+        "cá mẹ bơi vô đẻ.",
+        "Rồi cá bố tới",
+        "*thụ tinh cho trứng.*"
+      ],
+      "seconds": 6.5,
+      "sfx": "Rì rào thấp"
+    },
+    {
+      "motion": "gather",
+      "join": "match",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Cá mẹ cúi đầu.",
+        "Gom một lượt.",
+        "Rồi thêm lượt nữa.",
+        "Ổ trứng",
+        "*biến đâu rồi?*"
+      ],
+      "seconds": 6,
+      "sfx": "Hai lượt hút nước"
+    },
+    {
+      "motion": "reveal",
+      "join": "scene",
+      "facts": [
+        "F2",
+        "F3"
+      ],
+      "lines": [
+        "Thì ra nó",
+        "đang *ấp trứng*",
+        "ngay trong miệng.",
+        "Vậy còn chỗ đâu",
+        "để ăn?"
+      ],
+      "seconds": 6,
+      "sfx": "Chuyển sang âm nước kín",
+      "label": "Mô phỏng"
+    },
+    {
+      "motion": "churn",
+      "join": "match",
+      "facts": [
+        "F4"
+      ],
+      "lines": [
+        "Nhìn cằm nó nè.",
+        "Khi nó đảo trứng,",
+        "mấy quả gần mang",
+        "*dịch ra trước.*"
+      ],
+      "seconds": 6.5,
+      "sfx": "Hai nhịp nước đảo",
+      "label": "Mô phỏng"
+    },
+    {
+      "motion": "fast",
+      "join": "scene",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Miệng bận vậy,",
+        "cá mẹ ăn ít lắm.",
+        "Có khi nó còn",
+        "*nhịn ăn.*"
+      ],
+      "seconds": 6,
+      "sfx": "Tiếng nước nền nhẹ"
+    },
+    {
+      "motion": "hatch",
+      "join": "scene",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Trứng nở rồi,",
+        "miệng vẫn chưa rảnh.",
+        "Cá con còn mang",
+        "túi noãn hoàng",
+        "ở dưới bụng."
+      ],
+      "seconds": 6,
+      "sfx": "Bọt nổi thưa",
+      "label": "Mô phỏng · Tua nhanh"
+    },
+    {
+      "motion": "release",
+      "join": "scene",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Tiêu hết túi đó,",
+        "cá con mới ra.",
+        "Từ lúc ấp tới đây,",
+        "chừng *một hai tuần,*",
+        "tùy nhiệt độ nước."
+      ],
+      "seconds": 7,
+      "sfx": "Bọt nước xòe",
+      "label": "1–2 tuần"
+    },
+    {
+      "motion": "repel",
+      "join": "match",
+      "facts": [
+        "F5",
+        "F6"
+      ],
+      "lines": [
+        "Vừa bơi ra,",
+        "một con cá lạ",
+        "lại sấn tới.",
+        "Cá mẹ lao ra",
+        "*đuổi đi.*"
+      ],
+      "seconds": 5.5,
+      "sfx": "Nén âm rồi vụt nước"
+    },
+    {
+      "motion": "regroup",
+      "join": "scene",
+      "facts": [
+        "F5",
+        "F6"
+      ],
+      "lines": [
+        "Cả bầy quay đầu.",
+        "Mỗi đứa chui vào",
+        "miệng mẹ.",
+        "Kìa, còn sót",
+        "*một đứa!*"
+      ],
+      "seconds": 6,
+      "sfx": "Vài bọt nhỏ, nền lắng"
+    },
+    {
+      "motion": "shelter_again",
+      "join": "match",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Nó cũng vô nốt.",
+        "Vậy là",
+        "cái miệng ấy",
+        "lại *đầy.*"
+      ],
+      "seconds": 5,
+      "sfx": "Khớp hiệu ứng mở, ngắt một nhịp"
+    },
+    {
+      "motion": "disperse",
+      "join": "match",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Yên rồi.",
+        "Cá mẹ mở miệng.",
+        "Hồi nãy là trứng,",
+        "giờ bơi ra",
+        "*cả đàn cá con.*"
+      ],
+      "seconds": 6,
+      "sfx": "Gợn nước, rồi tan dần"
+    }
+  ]
+}

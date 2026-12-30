@@ -1,0 +1,16 @@
+﻿id,first,stop,frames,view,join,action,sfx
+01,0,165,165,wide,open,"Một con non bơi khỏi bụi cỏ bên phải, hướng về phía miệng cá mẹ bên trái.","Lá xào xạc, nước gợn"
+02,165,315,150,medium,match,Con non tăng tốc biến qua môi. Hàm khép sau khi đuôi qua.,"Hạ nền, bọt lúc khép miệng"
+03,315,465,150,detail,scene,Cá con bơi trở ra. Mắt và miệng cá mẹ vẫn cùng khung.,Bọt bật nhẹ
+04,465,645,180,wide,scene,"Cá bố hớt bùn ở đáy, để lộ hõm nông. Nó bơi sang phải.",Cát sột soạt
+05,645,840,195,medium,scene,"Mẹ đẻ vào hõm rồi rời khung, bố lướt qua trứng.",Rì rào thấp
+06,840,1020,180,medium,match,Mẹ thu từng cụm trứng vào miệng. Máy nán trên hõm vừa trống.,Hai lượt hút nước
+07,1020,1200,180,diagram,scene,Mở mặt cắt trên đầu cá mẹ để thấy trứng nằm trong khoang miệng.,Chuyển sang âm nước kín
+08,1200,1395,195,diagram,match,"Sàn miệng hạ, cụm trứng sau dồn về trước rồi ổn định.",Hai nhịp nước đảo
+09,1395,1575,180,medium,scene,"Khép mặt cắt. Mẹ bơi qua cụm lá trong ánh nước, giữ miệng đầy.",Tiếng nước nền nhẹ
+10,1575,1755,180,diagram,scene,"Qua thời gian, trứng nở thành cá non mang túi noãn hoàng, túi nhỏ dần.",Bọt nổi thưa
+11,1755,1965,210,wide,scene,Đàn con bơi ra thành nhóm. Cá mẹ giữ vị trí cạnh tán lá nổi.,Bọt nước xòe
+12,1965,2130,165,wide,match,"Cá lạ vào từ mép phải, cá mẹ lao tới đẩy lui.",Nén âm rồi vụt nước
+13,2130,2310,180,medium,scene,"Cá con bơi vào. Con cuối cùng dừng ở mép cỏ, đặt về bố cục mở.","Vài bọt nhỏ, nền lắng"
+14,2310,2460,150,medium,match,"Lặp lại động tác đầu phim, cùng cá mẹ và ngọn lá. Khép hàm, đợi rồi hé.","Khớp hiệu ứng mở, ngắt một nhịp"
+15,2460,2640,180,wide,match,"Kéo máy về bờ cỏ. Đàn con lại bơi ra, con sát cỏ rẽ ra khỏi đàn.","Gợn nước, rồi tan dần"

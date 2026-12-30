@@ -1,0 +1,909 @@
+{
+  "format": "wildlife-2d-v2",
+  "style": "story",
+  "title": "Sao cá rô phi con lại chui vào miệng mẹ?",
+  "fps": 30,
+  "total_frames": 2640,
+  "duration_s": 88.0,
+  "voice": "separate",
+  "timing": "estimated",
+  "scenes": [
+    {
+      "id": "01",
+      "view": "wide",
+      "join": "open",
+      "start": "Mép cỏ",
+      "action": "Một con non bơi khỏi bụi cỏ bên phải, hướng về phía miệng cá mẹ bên trái.",
+      "end": "Cá non đối diện miệng",
+      "sfx": "Lá xào xạc, nước gợn",
+      "facts": [
+        "F1",
+        "F5"
+      ],
+      "lines": [
+        "Cá rô phi vằn",
+        "*bé xíu này*",
+        "lạ lắm nghen.",
+        "Thấy cái miệng",
+        "bự chảng…"
+      ],
+      "seconds": 5.5,
+      "first": 0,
+      "stop": 165,
+      "frames": 165
+    },
+    {
+      "id": "02",
+      "view": "medium",
+      "join": "match",
+      "start": "Cá non đối diện miệng",
+      "action": "Con non tăng tốc biến qua môi. Hàm khép sau khi đuôi qua.",
+      "end": "Hàm khép",
+      "sfx": "Hạ nền, bọt lúc khép miệng",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Nó chẳng né.",
+        "Bơi thẳng tới.",
+        "Rồi…",
+        "*mất tiêu!*",
+        "Bị nuốt rồi hả?"
+      ],
+      "seconds": 5,
+      "first": 165,
+      "stop": 315,
+      "frames": 150
+    },
+    {
+      "id": "03",
+      "view": "detail",
+      "join": "scene",
+      "start": "Hàm khép",
+      "action": "Cá con bơi trở ra. Mắt và miệng cá mẹ vẫn cùng khung.",
+      "end": "Con non ra ngoài",
+      "sfx": "Bọt bật nhẹ",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Khoan.",
+        "Coi kỹ nè.",
+        "Nó lại bơi ra!",
+        "*Còn nguyên.*"
+      ],
+      "seconds": 5,
+      "first": 315,
+      "stop": 465,
+      "frames": 150
+    },
+    {
+      "id": "04",
+      "view": "wide",
+      "join": "scene",
+      "start": "Bãi cát",
+      "action": "Cá bố hớt bùn ở đáy, để lộ hõm nông. Nó bơi sang phải.",
+      "end": "Hõm cát",
+      "sfx": "Cát sột soạt",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "lines": [
+        "Muốn biết sao,",
+        "coi lại hồi",
+        "nó còn là",
+        "*cái trứng.*",
+        "Cá bố đào",
+        "một hõm dưới đáy."
+      ],
+      "seconds": 6,
+      "first": 465,
+      "stop": 645,
+      "frames": 180
+    },
+    {
+      "id": "05",
+      "view": "medium",
+      "join": "scene",
+      "start": "Hõm cát",
+      "action": "Mẹ đẻ vào hõm rồi rời khung, bố lướt qua trứng.",
+      "end": "Trứng nằm trong hõm",
+      "sfx": "Rì rào thấp",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Cá mẹ bơi vô,",
+        "đẻ trứng xuống đó.",
+        "Vừa đẻ xong,",
+        "cá bố bơi tới",
+        "*thụ tinh cho trứng.*"
+      ],
+      "seconds": 6.5,
+      "first": 645,
+      "stop": 840,
+      "frames": 195
+    },
+    {
+      "id": "06",
+      "view": "medium",
+      "join": "match",
+      "start": "Trứng nằm trong hõm",
+      "action": "Mẹ thu từng cụm trứng vào miệng. Máy nán trên hõm vừa trống.",
+      "end": "Hõm trống",
+      "sfx": "Hai lượt hút nước",
+      "facts": [
+        "F2"
+      ],
+      "lines": [
+        "Tới lượt cá mẹ.",
+        "Nó cúi xuống.",
+        "Gom một mớ.",
+        "Thêm một mớ.",
+        "Ủa,",
+        "*hết sạch trứng?*"
+      ],
+      "seconds": 6,
+      "first": 840,
+      "stop": 1020,
+      "frames": 180
+    },
+    {
+      "id": "07",
+      "view": "diagram",
+      "join": "scene",
+      "start": "Hàm đầy",
+      "action": "Mở mặt cắt trên đầu cá mẹ để thấy trứng nằm trong khoang miệng.",
+      "end": "Lộ trứng",
+      "sfx": "Chuyển sang âm nước kín",
+      "facts": [
+        "F2",
+        "F3"
+      ],
+      "lines": [
+        "Ổ trứng đi rồi.",
+        "Đi theo cá mẹ.",
+        "Nó giữ trứng",
+        "ngay trong miệng",
+        "để *ấp.*"
+      ],
+      "seconds": 6,
+      "label": "Mô phỏng",
+      "first": 1020,
+      "stop": 1200,
+      "frames": 180
+    },
+    {
+      "id": "08",
+      "view": "diagram",
+      "join": "match",
+      "start": "Lộ trứng",
+      "action": "Sàn miệng hạ, cụm trứng sau dồn về trước rồi ổn định.",
+      "end": "Trứng phía trước",
+      "sfx": "Hai nhịp nước đảo",
+      "facts": [
+        "F4"
+      ],
+      "lines": [
+        "Nhìn dưới cằm nè.",
+        "Mỗi lần đảo trứng,",
+        "mấy quả sát mang",
+        "*dạt ra trước.*",
+        "Có lẽ nhờ vậy,",
+        "trứng bớt dồn ở mang."
+      ],
+      "seconds": 6.5,
+      "label": "Mô phỏng",
+      "first": 1200,
+      "stop": 1395,
+      "frames": 195
+    },
+    {
+      "id": "09",
+      "view": "medium",
+      "join": "scene",
+      "start": "Cá mẹ ngậm trứng",
+      "action": "Khép mặt cắt. Mẹ bơi qua cụm lá trong ánh nước, giữ miệng đầy.",
+      "end": "Bóng qua lá",
+      "sfx": "Tiếng nước nền nhẹ",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Miệng bận ấp trứng,",
+        "ăn kiểu gì ta?",
+        "Cá mẹ ăn ít lắm.",
+        "Có khi",
+        "*nhịn luôn.*"
+      ],
+      "seconds": 6,
+      "first": 1395,
+      "stop": 1575,
+      "frames": 180
+    },
+    {
+      "id": "10",
+      "view": "diagram",
+      "join": "scene",
+      "start": "Trứng trong miệng",
+      "action": "Qua thời gian, trứng nở thành cá non mang túi noãn hoàng, túi nhỏ dần.",
+      "end": "Đàn non trong miệng",
+      "sfx": "Bọt nổi thưa",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Trứng nở.",
+        "Cá con còn ở đó,",
+        "sống nhờ túi",
+        "noãn hoàng dưới bụng.",
+        "Túi ấy",
+        "*nhỏ dần.*"
+      ],
+      "seconds": 6,
+      "label": "Mô phỏng · Tua nhanh",
+      "first": 1575,
+      "stop": 1755,
+      "frames": 180
+    },
+    {
+      "id": "11",
+      "view": "wide",
+      "join": "scene",
+      "start": "Cá mẹ ở bờ cỏ",
+      "action": "Đàn con bơi ra thành nhóm. Cá mẹ giữ vị trí cạnh tán lá nổi.",
+      "end": "Đàn con phía phải",
+      "sfx": "Bọt nước xòe",
+      "facts": [
+        "F3"
+      ],
+      "lines": [
+        "Khi túi ấy tiêu hết,",
+        "đám nhỏ mới bơi ra.",
+        "Tính từ lúc ấp,",
+        "chừng *một đến hai tuần,*",
+        "tùy nước ấm hay mát."
+      ],
+      "seconds": 7,
+      "label": "1–2 tuần",
+      "first": 1755,
+      "stop": 1965,
+      "frames": 210
+    },
+    {
+      "id": "12",
+      "view": "wide",
+      "join": "match",
+      "start": "Đàn con phía phải",
+      "action": "Cá lạ vào từ mép phải, cá mẹ lao tới đẩy lui.",
+      "end": "Cá lạ rút đi",
+      "sfx": "Nén âm rồi vụt nước",
+      "facts": [
+        "F5",
+        "F6"
+      ],
+      "lines": [
+        "Đang bơi ngon lành,",
+        "một con cá lạ",
+        "*lù lù hiện ra.*",
+        "Cá mẹ phóng tới,",
+        "đuổi nó đi."
+      ],
+      "seconds": 5.5,
+      "first": 1965,
+      "stop": 2130,
+      "frames": 165
+    },
+    {
+      "id": "13",
+      "view": "medium",
+      "join": "scene",
+      "start": "Cỏ bên phải",
+      "action": "Cá con bơi vào. Con cuối cùng dừng ở mép cỏ, đặt về bố cục mở.",
+      "end": "Cá non đối diện miệng",
+      "sfx": "Vài bọt nhỏ, nền lắng",
+      "facts": [
+        "F5",
+        "F6"
+      ],
+      "lines": [
+        "Đám nhỏ tản ra,",
+        "rồi quay đầu.",
+        "Từng con, từng con",
+        "*chui vào miệng mẹ.*",
+        "Còn một đứa…"
+      ],
+      "seconds": 6,
+      "first": 2130,
+      "stop": 2310,
+      "frames": 180
+    },
+    {
+      "id": "14",
+      "view": "medium",
+      "join": "match",
+      "start": "Cá non đối diện miệng",
+      "action": "Lặp lại động tác đầu phim, cùng cá mẹ và ngọn lá. Khép hàm, đợi rồi hé.",
+      "end": "Hàm khép",
+      "sfx": "Khớp hiệu ứng mở, ngắt một nhịp",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Nhớ nó hông?",
+        "Tưởng bị ăn.",
+        "Ai dè…",
+        "vô miệng mẹ",
+        "*trốn!*"
+      ],
+      "seconds": 5,
+      "first": 2310,
+      "stop": 2460,
+      "frames": 150
+    },
+    {
+      "id": "15",
+      "view": "wide",
+      "join": "match",
+      "start": "Hàm khép",
+      "action": "Kéo máy về bờ cỏ. Đàn con lại bơi ra, con sát cỏ rẽ ra khỏi đàn.",
+      "end": "Đàn con ra ngoài",
+      "sfx": "Gợn nước, rồi tan dần",
+      "facts": [
+        "F5"
+      ],
+      "lines": [
+        "Yên rồi.",
+        "Cái cửa lại mở.",
+        "Và nguyên bầy",
+        "*ùa ra.*"
+      ],
+      "seconds": 6,
+      "first": 2460,
+      "stop": 2640,
+      "frames": 180
+    }
+  ],
+  "cues": [
+    {
+      "scene": "01",
+      "first": 0,
+      "stop": 41,
+      "text": "Cá rô phi vằn",
+      "style": "Cá rô phi vằn"
+    },
+    {
+      "scene": "01",
+      "first": 41,
+      "stop": 72,
+      "text": "bé xíu này",
+      "style": "*bé xíu này*"
+    },
+    {
+      "scene": "01",
+      "first": 72,
+      "stop": 108,
+      "text": "lạ lắm nghen.",
+      "style": "lạ lắm nghen."
+    },
+    {
+      "scene": "01",
+      "first": 108,
+      "stop": 139,
+      "text": "Thấy cái miệng",
+      "style": "Thấy cái miệng"
+    },
+    {
+      "scene": "01",
+      "first": 139,
+      "stop": 165,
+      "text": "bự chảng…",
+      "style": "bự chảng…"
+    },
+    {
+      "scene": "02",
+      "first": 165,
+      "stop": 197,
+      "text": "Nó chẳng né.",
+      "style": "Nó chẳng né."
+    },
+    {
+      "scene": "02",
+      "first": 197,
+      "stop": 229,
+      "text": "Bơi thẳng tới.",
+      "style": "Bơi thẳng tới."
+    },
+    {
+      "scene": "02",
+      "first": 229,
+      "stop": 251,
+      "text": "Rồi…",
+      "style": "Rồi…"
+    },
+    {
+      "scene": "02",
+      "first": 251,
+      "stop": 274,
+      "text": "mất tiêu!",
+      "style": "*mất tiêu!*"
+    },
+    {
+      "scene": "02",
+      "first": 274,
+      "stop": 315,
+      "text": "Bị nuốt rồi hả?",
+      "style": "Bị nuốt rồi hả?"
+    },
+    {
+      "scene": "03",
+      "first": 315,
+      "stop": 343,
+      "text": "Khoan.",
+      "style": "Khoan."
+    },
+    {
+      "scene": "03",
+      "first": 343,
+      "stop": 384,
+      "text": "Coi kỹ nè.",
+      "style": "Coi kỹ nè."
+    },
+    {
+      "scene": "03",
+      "first": 384,
+      "stop": 435,
+      "text": "Nó lại bơi ra!",
+      "style": "Nó lại bơi ra!"
+    },
+    {
+      "scene": "03",
+      "first": 435,
+      "stop": 465,
+      "text": "Còn nguyên.",
+      "style": "*Còn nguyên.*"
+    },
+    {
+      "scene": "04",
+      "first": 465,
+      "stop": 497,
+      "text": "Muốn biết sao,",
+      "style": "Muốn biết sao,"
+    },
+    {
+      "scene": "04",
+      "first": 497,
+      "stop": 525,
+      "text": "coi lại hồi",
+      "style": "coi lại hồi"
+    },
+    {
+      "scene": "04",
+      "first": 525,
+      "stop": 553,
+      "text": "nó còn là",
+      "style": "nó còn là"
+    },
+    {
+      "scene": "04",
+      "first": 553,
+      "stop": 576,
+      "text": "cái trứng.",
+      "style": "*cái trứng.*"
+    },
+    {
+      "scene": "04",
+      "first": 576,
+      "stop": 604,
+      "text": "Cá bố đào",
+      "style": "Cá bố đào"
+    },
+    {
+      "scene": "04",
+      "first": 604,
+      "stop": 645,
+      "text": "một hõm dưới đáy.",
+      "style": "một hõm dưới đáy."
+    },
+    {
+      "scene": "05",
+      "first": 645,
+      "stop": 687,
+      "text": "Cá mẹ bơi vô,",
+      "style": "Cá mẹ bơi vô,"
+    },
+    {
+      "scene": "05",
+      "first": 687,
+      "stop": 728,
+      "text": "đẻ trứng xuống đó.",
+      "style": "đẻ trứng xuống đó."
+    },
+    {
+      "scene": "05",
+      "first": 728,
+      "stop": 761,
+      "text": "Vừa đẻ xong,",
+      "style": "Vừa đẻ xong,"
+    },
+    {
+      "scene": "05",
+      "first": 761,
+      "stop": 798,
+      "text": "cá bố bơi tới",
+      "style": "cá bố bơi tới"
+    },
+    {
+      "scene": "05",
+      "first": 798,
+      "stop": 840,
+      "text": "thụ tinh cho trứng.",
+      "style": "*thụ tinh cho trứng.*"
+    },
+    {
+      "scene": "06",
+      "first": 840,
+      "stop": 878,
+      "text": "Tới lượt cá mẹ.",
+      "style": "Tới lượt cá mẹ."
+    },
+    {
+      "scene": "06",
+      "first": 878,
+      "stop": 909,
+      "text": "Nó cúi xuống.",
+      "style": "Nó cúi xuống."
+    },
+    {
+      "scene": "06",
+      "first": 909,
+      "stop": 939,
+      "text": "Gom một mớ.",
+      "style": "Gom một mớ."
+    },
+    {
+      "scene": "06",
+      "first": 939,
+      "stop": 969,
+      "text": "Thêm một mớ.",
+      "style": "Thêm một mớ."
+    },
+    {
+      "scene": "06",
+      "first": 969,
+      "stop": 990,
+      "text": "Ủa,",
+      "style": "Ủa,"
+    },
+    {
+      "scene": "06",
+      "first": 990,
+      "stop": 1020,
+      "text": "hết sạch trứng?",
+      "style": "*hết sạch trứng?*"
+    },
+    {
+      "scene": "07",
+      "first": 1020,
+      "stop": 1065,
+      "text": "Ổ trứng đi rồi.",
+      "style": "Ổ trứng đi rồi."
+    },
+    {
+      "scene": "07",
+      "first": 1065,
+      "stop": 1109,
+      "text": "Đi theo cá mẹ.",
+      "style": "Đi theo cá mẹ."
+    },
+    {
+      "scene": "07",
+      "first": 1109,
+      "stop": 1140,
+      "text": "Nó giữ trứng",
+      "style": "Nó giữ trứng"
+    },
+    {
+      "scene": "07",
+      "first": 1140,
+      "stop": 1174,
+      "text": "ngay trong miệng",
+      "style": "ngay trong miệng"
+    },
+    {
+      "scene": "07",
+      "first": 1174,
+      "stop": 1200,
+      "text": "để ấp.",
+      "style": "để *ấp.*"
+    },
+    {
+      "scene": "08",
+      "first": 1200,
+      "stop": 1233,
+      "text": "Nhìn dưới cằm nè.",
+      "style": "Nhìn dưới cằm nè."
+    },
+    {
+      "scene": "08",
+      "first": 1233,
+      "stop": 1266,
+      "text": "Mỗi lần đảo trứng,",
+      "style": "Mỗi lần đảo trứng,"
+    },
+    {
+      "scene": "08",
+      "first": 1266,
+      "stop": 1296,
+      "text": "mấy quả sát mang",
+      "style": "mấy quả sát mang"
+    },
+    {
+      "scene": "08",
+      "first": 1296,
+      "stop": 1322,
+      "text": "dạt ra trước.",
+      "style": "*dạt ra trước.*"
+    },
+    {
+      "scene": "08",
+      "first": 1322,
+      "stop": 1355,
+      "text": "Có lẽ nhờ vậy,",
+      "style": "Có lẽ nhờ vậy,"
+    },
+    {
+      "scene": "08",
+      "first": 1355,
+      "stop": 1395,
+      "text": "trứng bớt dồn ở mang.",
+      "style": "trứng bớt dồn ở mang."
+    },
+    {
+      "scene": "09",
+      "first": 1395,
+      "stop": 1437,
+      "text": "Miệng bận ấp trứng,",
+      "style": "Miệng bận ấp trứng,"
+    },
+    {
+      "scene": "09",
+      "first": 1437,
+      "stop": 1478,
+      "text": "ăn kiểu gì ta?",
+      "style": "ăn kiểu gì ta?"
+    },
+    {
+      "scene": "09",
+      "first": 1478,
+      "stop": 1528,
+      "text": "Cá mẹ ăn ít lắm.",
+      "style": "Cá mẹ ăn ít lắm."
+    },
+    {
+      "scene": "09",
+      "first": 1528,
+      "stop": 1551,
+      "text": "Có khi",
+      "style": "Có khi"
+    },
+    {
+      "scene": "09",
+      "first": 1551,
+      "stop": 1575,
+      "text": "nhịn luôn.",
+      "style": "*nhịn luôn.*"
+    },
+    {
+      "scene": "10",
+      "first": 1575,
+      "stop": 1598,
+      "text": "Trứng nở.",
+      "style": "Trứng nở."
+    },
+    {
+      "scene": "10",
+      "first": 1598,
+      "stop": 1645,
+      "text": "Cá con còn ở đó,",
+      "style": "Cá con còn ở đó,"
+    },
+    {
+      "scene": "10",
+      "first": 1645,
+      "stop": 1672,
+      "text": "sống nhờ túi",
+      "style": "sống nhờ túi"
+    },
+    {
+      "scene": "10",
+      "first": 1672,
+      "stop": 1711,
+      "text": "noãn hoàng dưới bụng.",
+      "style": "noãn hoàng dưới bụng."
+    },
+    {
+      "scene": "10",
+      "first": 1711,
+      "stop": 1732,
+      "text": "Túi ấy",
+      "style": "Túi ấy"
+    },
+    {
+      "scene": "10",
+      "first": 1732,
+      "stop": 1755,
+      "text": "nhỏ dần.",
+      "style": "*nhỏ dần.*"
+    },
+    {
+      "scene": "11",
+      "first": 1755,
+      "stop": 1799,
+      "text": "Khi túi ấy tiêu hết,",
+      "style": "Khi túi ấy tiêu hết,"
+    },
+    {
+      "scene": "11",
+      "first": 1799,
+      "stop": 1842,
+      "text": "đám nhỏ mới bơi ra.",
+      "style": "đám nhỏ mới bơi ra."
+    },
+    {
+      "scene": "11",
+      "first": 1842,
+      "stop": 1878,
+      "text": "Tính từ lúc ấp,",
+      "style": "Tính từ lúc ấp,"
+    },
+    {
+      "scene": "11",
+      "first": 1878,
+      "stop": 1921,
+      "text": "chừng một đến hai tuần,",
+      "style": "chừng *một đến hai tuần,*"
+    },
+    {
+      "scene": "11",
+      "first": 1921,
+      "stop": 1965,
+      "text": "tùy nước ấm hay mát.",
+      "style": "tùy nước ấm hay mát."
+    },
+    {
+      "scene": "12",
+      "first": 1965,
+      "stop": 2000,
+      "text": "Đang bơi ngon lành,",
+      "style": "Đang bơi ngon lành,"
+    },
+    {
+      "scene": "12",
+      "first": 2000,
+      "stop": 2032,
+      "text": "một con cá lạ",
+      "style": "một con cá lạ"
+    },
+    {
+      "scene": "12",
+      "first": 2032,
+      "stop": 2067,
+      "text": "lù lù hiện ra.",
+      "style": "*lù lù hiện ra.*"
+    },
+    {
+      "scene": "12",
+      "first": 2067,
+      "stop": 2102,
+      "text": "Cá mẹ phóng tới,",
+      "style": "Cá mẹ phóng tới,"
+    },
+    {
+      "scene": "12",
+      "first": 2102,
+      "stop": 2130,
+      "text": "đuổi nó đi.",
+      "style": "đuổi nó đi."
+    },
+    {
+      "scene": "13",
+      "first": 2130,
+      "stop": 2169,
+      "text": "Đám nhỏ tản ra,",
+      "style": "Đám nhỏ tản ra,"
+    },
+    {
+      "scene": "13",
+      "first": 2169,
+      "stop": 2200,
+      "text": "rồi quay đầu.",
+      "style": "rồi quay đầu."
+    },
+    {
+      "scene": "13",
+      "first": 2200,
+      "stop": 2240,
+      "text": "Từng con, từng con",
+      "style": "Từng con, từng con"
+    },
+    {
+      "scene": "13",
+      "first": 2240,
+      "stop": 2279,
+      "text": "chui vào miệng mẹ.",
+      "style": "*chui vào miệng mẹ.*"
+    },
+    {
+      "scene": "13",
+      "first": 2279,
+      "stop": 2310,
+      "text": "Còn một đứa…",
+      "style": "Còn một đứa…"
+    },
+    {
+      "scene": "14",
+      "first": 2310,
+      "stop": 2345,
+      "text": "Nhớ nó hông?",
+      "style": "Nhớ nó hông?"
+    },
+    {
+      "scene": "14",
+      "first": 2345,
+      "stop": 2380,
+      "text": "Tưởng bị ăn.",
+      "style": "Tưởng bị ăn."
+    },
+    {
+      "scene": "14",
+      "first": 2380,
+      "stop": 2406,
+      "text": "Ai dè…",
+      "style": "Ai dè…"
+    },
+    {
+      "scene": "14",
+      "first": 2406,
+      "stop": 2436,
+      "text": "vô miệng mẹ",
+      "style": "vô miệng mẹ"
+    },
+    {
+      "scene": "14",
+      "first": 2436,
+      "stop": 2460,
+      "text": "trốn!",
+      "style": "*trốn!*"
+    },
+    {
+      "scene": "15",
+      "first": 2460,
+      "stop": 2497,
+      "text": "Yên rồi.",
+      "style": "Yên rồi."
+    },
+    {
+      "scene": "15",
+      "first": 2497,
+      "stop": 2560,
+      "text": "Cái cửa lại mở.",
+      "style": "Cái cửa lại mở."
+    },
+    {
+      "scene": "15",
+      "first": 2560,
+      "stop": 2603,
+      "text": "Và nguyên bầy",
+      "style": "Và nguyên bầy"
+    },
+    {
+      "scene": "15",
+      "first": 2603,
+      "stop": 2640,
+      "text": "ùa ra.",
+      "style": "*ùa ra.*"
+    }
+  ]
+}
