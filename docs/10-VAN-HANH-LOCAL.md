@@ -2,15 +2,17 @@
 
 ## Chọn môi trường
 
+Sau khi clone trên Windows x64, chạy `setup.bat` rồi `start.bat` từ thư mục gốc. Xem [bộ cài Windows](13-CAI-WINDOWS.md).
+
 Bản cài tại E:\DU_AN\Wildlife-Studio-Codex chạy trên Windows bằng Python 3.12, MySQL 8.4.11, Redis Windows, hai worker Celery solo, Next.js và bộ dựng MSYS2. Thư mục runs chứa cả bản cài riêng, CSDL MySQL, môi trường Python gốc và nhật ký. Giữ nguyên runs, .venv, data và .env. Khi vừa bật lại máy, từ PowerShell tại gốc dự án chạy lệnh dưới đây. Giữ cửa sổ mở trong lúc làm việc.
 
 ```powershell
 .\.venv\Scripts\python.exe ops\windows_local.py
 ```
 
-Truy cập [Wildlife Studio](http://127.0.0.1:3100). Nếu đã hoạt động, lệnh chỉ kiểm trạng thái. Chờ phim hoàn tất trước khi nhấn Ctrl+C ở cửa sổ đã khởi động. Cổng 3100 dành cho trình duyệt, 8104 cho API, 33184 cho MySQL và 6394 cho Redis, đều trên loopback. Redis này dành cho một người trên máy tin cậy. Khi khởi động lại sau thay đổi mã, dùng npm ci và npm run build trong apps/web nếu đã thay frontend. Chỉ dùng lệnh Windows này tại bản cài có sẵn các binary và DB đã tạo. Các thư mục chạy không đưa lên Git.
+Truy cập [Wildlife Studio](http://127.0.0.1:3100). Nếu đã hoạt động, lệnh chỉ kiểm trạng thái. Chờ phim hoàn tất trước khi nhấn Ctrl+C ở cửa sổ đã khởi động. Cổng 3100 dành cho trình duyệt, 8104 cho API, 33184 cho MySQL và 6394 cho Redis, đều trên loopback. Redis này dành cho một người trên máy tin cậy. Khi cập nhật thư viện hoặc giao diện, dừng ứng dụng rồi chạy lại setup.bat. Các thư mục chạy không đưa lên Git.
 
-Trên máy khác dùng Docker Desktop với Linux containers hoặc Docker Engine và Compose. Từ thư mục gốc chạy các lệnh dưới. Bỏ bước init_env khi đã có .env. Script không thay mật khẩu cũ.
+Nếu chọn Docker, dùng Docker Desktop với Linux containers hoặc Docker Engine và Compose. Từ thư mục gốc chạy các lệnh dưới. Bỏ bước init_env khi đã có .env. Script không thay mật khẩu cũ.
 
 ```powershell
 python ops/init_env.py

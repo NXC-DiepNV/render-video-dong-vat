@@ -2,6 +2,8 @@
 
 ## Bắt đầu trên máy Windows
 
+Có thể cài trực tiếp bằng [setup.bat và start.bat](13-CAI-WINDOWS.md) trên Windows x64. Phần tiếp theo hướng dẫn phương án WSL2 và Docker.
+
 Giải nén gói vào thư mục sạch, ví dụ `D:\DuAn\Wildlife-Studio-Codex`. Mở đúng thư mục đó bằng VS Code. Codex cần thấy AGENTS.md, renderer và docs cùng cấp. Có thể dùng ngay prompt giao việc. Với máy Windows, WSL2 thuận tiện cho bộ dựng dùng g++ và libcairo.so.2. Không cần cài lại WSL nếu đã có distro phù hợp.
 
 ```powershell

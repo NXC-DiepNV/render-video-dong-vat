@@ -2,7 +2,20 @@
 
 Ứng dụng local tạo phim động vật 2D từ một tiêu đề tiếng Việt. Web Next.js gọi FastAPI. MySQL lưu lịch sử và phiên bản, Redis/Celery điều phối hai worker. C++17, Cairo và FFmpeg dựng từng khung, ghép âm và phụ đề. Sau cài đặt, quy trình tạo phim chạy độc lập với IDE.
 
-## Mở bản cài trên máy này
+## Cài trên Windows x64 sau khi clone
+
+Cần Internet, Windows 10/11 x64 có PowerShell và curl.exe. Mở PowerShell trong thư mục gốc của bản clone, chạy lần lượt hai lệnh. Chỉ chạy lệnh thứ hai sau khi bộ cài báo sẵn sàng.
+
+```powershell
+.\setup.bat
+.\start.bat
+```
+
+**Những lần sau chỉ cần chạy `.\start.bat`.** Mở địa chỉ in ra, thường là [127.0.0.1:3100](http://127.0.0.1:3100). Nếu cổng này bận, dùng địa chỉ 3101 được thông báo. Giữ cửa sổ mở. Chờ dựng xong và nhấn Ctrl+C để dừng.
+
+Bộ cài tự tạo .env khi chưa có, tải công cụ vào runs, khởi tạo MySQL và build web. Bản mới dùng fixture với ba tựa mẫu. Cài CLI riêng nếu muốn dùng kịch bản AI. Xem [hướng dẫn cài đặt, cập nhật và chuyển máy](docs/13-CAI-WINDOWS.md). Kiểm tra bản cài không tải lại bằng `.\setup.bat --check`.
+
+## Chạy trực tiếp qua Python sau khi cài
 
 Vào [Xưởng phim](http://127.0.0.1:3100). Nếu đã tắt máy, chạy từ PowerShell ở thư mục dự án và giữ cửa sổ mở.
 
@@ -10,20 +23,20 @@ Vào [Xưởng phim](http://127.0.0.1:3100). Nếu đã tắt máy, chạy từ 
 .\.venv\Scripts\python.exe ops\windows_local.py
 ```
 
-Bản Windows này dùng bộ công cụ riêng tại runs và dữ liệu tại data. Không xóa hai thư mục này. Để cài trên máy mới, dùng Docker Compose. Hai môi trường dùng kho lưu trữ riêng.
+Bản Windows này dùng bộ công cụ riêng tại runs và dữ liệu tại data. Không xóa hai thư mục này. Có thể dùng Docker Compose ở mục dưới. Hai môi trường dùng kho lưu trữ riêng.
 
 ## Dùng Codex CLI hoặc Antigravity CLI viết kịch bản
 
 Trong PowerShell tại thư mục dự án, chọn **một** lệnh. Nếu xưởng đã mở bằng một chế độ khác, chờ dựng xong rồi nhấn Ctrl+C tại cửa sổ cũ.
 
 ```powershell
-.\.venv\Scripts\python.exe ops\windows_local.py --provider codex
+.\start.bat --provider codex
 ```
 
 Hoặc
 
 ```powershell
-.\.venv\Scripts\python.exe ops\windows_local.py --provider antigravity
+.\start.bat --provider antigravity
 ```
 
 Đăng nhập theo hướng dẫn của CLI lần đầu. Giữ cửa sổ PowerShell mở và vào [Xưởng phim](http://127.0.0.1:3100). Kiểm tra tên CLI ở góc trên. Nhập thử “Khi có nguy hiểm, cá rô phi con trốn đâu?” rồi nhấn **Tạo video**. CLI viết lời mới từ kho dữ kiện có sẵn. Chế độ này không cần khóa Gemini. Tài khoản CLI có thể bị tính phí. Lệnh không sửa .env. Xem [hướng dẫn CLI](docs/12-CLI-KICH-BAN.md) để chọn model, bật tra cứu web hoặc kiểm tra đăng nhập.
