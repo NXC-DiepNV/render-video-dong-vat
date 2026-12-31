@@ -86,4 +86,14 @@ class Story(unittest.TestCase):
     def test_ass(self):
         self.e['scenes'][0]['lines']=['{x}']
         self.invalid()
+    def test_new_packs_registered(self):
+        catalog=read(ROOT/'renderer/packs/catalog.json')
+        for slug,species in [('gecko','Eublepharis macularius'),('snake','Python bivittatus')]:
+            self.assertIn(slug,catalog)
+            pack=catalog[slug]
+            self.assertEqual(pack['species'],species)
+            self.assertTrue((ROOT/'renderer/packs'/slug/'film.cpp').is_file())
+            motions=list(pack['motions'].values())
+            self.assertEqual([m['slot'] for m in motions],list(range(1,len(motions)+1)))
+            self.assertEqual(motions[0]['view'],'wide')
 if __name__=='__main__':unittest.main()

@@ -65,6 +65,43 @@ async function main() {
       await page.goto("/");
       await page.getByText(/CLI viết lời mới/).waitFor();
       assert.equal((await page.locator(".status").innerText()).trim(), label);
+      const id = "00000000-0000-4000-8000-000000000003";
+      const run = {
+        provider,
+        run_id: id,
+        version: 3,
+        state: "needs_asset",
+        title: "Kiểm thử cảnh đuôi rời",
+        progress: 12,
+        artifacts: [],
+        error: {
+          code: "needs_asset",
+          stage: "writing",
+          trace_id: id,
+          message: "Chưa có gói hình hoặc động tác phù hợp.",
+          details: { brief: "Cảnh 6 dùng nhầm tín hiệu." },
+        },
+      };
+      await page.route("**/api/v1/runs/" + id, (r) => r.fulfill({ json: run }));
+      await page.route("**/api/v1/runs/" + id + "/events**", (r) =>
+        r.fulfill({ json: [] }),
+      );
+      await page.goto("/runs/" + id);
+      await page.getByText("Cần kiểm tra cảnh", { exact: true }).waitFor();
+      const alert = page.getByRole("alert").first();
+      assert.match(await alert.innerText(), /Cảnh 6 dùng nhầm/);
+      assert.doesNotMatch(await alert.innerText(), /Chưa có gói hình/);
+      run.error.details.reason = "missing_asset";
+      await page.reload();
+      await page.getByText("Thiếu hình", { exact: true }).waitFor();
+      assert.match(await alert.innerText(), /Chưa có gói hình/);
+      run.state = "failed";
+      run.error.code = "invalid_story";
+      run.error.message = "Hình chưa khớp với lời.";
+      run.error.details.reason = "motion_mismatch";
+      await page.reload();
+      await page.getByText("Kịch bản chưa đạt", { exact: true }).waitFor();
+      assert.match(await alert.innerText(), /Hình chưa khớp/);
       await page.close();
       console.log(provider, "UI OK (synthetic health)");
     }

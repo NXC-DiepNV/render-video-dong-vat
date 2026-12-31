@@ -86,6 +86,11 @@ def main() -> None:
     parser.add_argument(
         "--check-ai", action="store_true", help="Kiểm tra CLI và đăng nhập, không gửi nội dung"
     )
+    parser.add_argument(
+        "--external-db",
+        action="store_true",
+        help="Dùng MySQL và Redis đã chạy sẵn (ví dụ trong Docker) thay vì bản portable trong runs/",
+    )
     opts = parser.parse_args()
     provider = opts.provider or CONFIG.get("AI_PROVIDER", "fixture")
     if provider in ("codex", "antigravity"):
@@ -126,8 +131,26 @@ def main() -> None:
                 f"Không mở được CLI ({type(exc).__name__}). Kiểm tra AI_CLI_BIN và AI_CLI_HOME."
             ) from None
         research = CONFIG.get("AI_CLI_RESEARCH", "curated")
-        if research not in ("curated", "gemini"):
-            raise SystemExit("AI_CLI_RESEARCH phải là curated hoặc gemini.")
+        if research not in ("curated", "gemini", "antigravity_search", "codex_search"):
+            raise SystemExit(
+                "AI_CLI_RESEARCH phải là curated, gemini, antigravity_search hoặc codex_search."
+            )
+        if research in ("antigravity_search", "codex_search"):
+            search_cli = "antigravity_cli" if research == "antigravity_search" else "codex_cli"
+            if search_cli != provider:
+                try:
+                    print(f"{search_cli} (search) · {executable(search_cli).name}", flush=True)
+                    if not login(search_cli):
+                        if opts.check_ai:
+                            raise SystemExit(
+                                f"Chưa đăng nhập {search_cli}. Chạy lại với --provider "
+                                f"{search_cli.removesuffix('_cli')} --login."
+                            )
+                        print(f"Đăng nhập {search_cli} để tra cứu nguồn web.", flush=True)
+                        if not login(search_cli, interactive=True) or not login(search_cli):
+                            raise SystemExit(f"Đăng nhập {search_cli} chưa hoàn tất.")
+                except Problem as exc:
+                    raise SystemExit(exc.message) from None
         if research == "gemini" and not all(
             CONFIG.get(k) for k in ("GEMINI_API_KEY", "GEMINI_RESEARCH_MODEL")
         ):
@@ -137,17 +160,25 @@ def main() -> None:
             return
     elif opts.login or opts.check_ai:
         raise SystemExit("Dùng --provider codex hoặc --provider antigravity.")
-    if any(online(p) for p in (33184, 6394, 8104)):
-        raise SystemExit("Một dịch vụ vẫn đang chạy. Kiểm tra các cổng 33184, 6394 và 8104.")
-    for item in (
-        PY,
-        MYSQL / "bin/mysqld.exe",
-        BIN / "mysqldata/mysql.ibd",
-        REDIS / "redis-server.exe",
-        BIN / "bin/ffmpeg.exe",
-        BIN / "ucrt64/bin/g++.exe",
-        WEB / ".next/BUILD_ID",
-    ):
+    external_db = bool(opts.external_db)
+    mysql_port = int(CONFIG.get("MYSQL_LOCAL_PORT") or "33184")
+    redis_port = int(CONFIG.get("REDIS_LOCAL_PORT") or "6394")
+    if external_db:
+        if online(8104):
+            raise SystemExit("Cổng API 8104 đang bận. Dừng tiến trình cũ trước khi chạy lại.")
+        if not (online(mysql_port) and online(redis_port)):
+            raise SystemExit(
+                f"Chưa thấy MySQL ({mysql_port}) hoặc Redis ({redis_port}) trên {LOCAL}. "
+                "Chạy: docker compose -f compose.yaml -f ops/compose.db.yaml up -d mysql redis"
+            )
+    elif any(online(p) for p in (mysql_port, redis_port, 8104)):
+        raise SystemExit(
+            f"Một dịch vụ vẫn đang chạy. Kiểm tra các cổng {mysql_port}, {redis_port} và 8104."
+        )
+    required = [PY, BIN / "bin/ffmpeg.exe", BIN / "ucrt64/bin/g++.exe", WEB / ".next/BUILD_ID"]
+    if not external_db:
+        required.extend([MYSQL / "bin/mysqld.exe", BIN / "mysqldata/mysql.ibd", REDIS / "redis-server.exe"])
+    for item in required:
         if not item.exists():
             raise SystemExit("Thiếu thành phần Windows. Hãy chạy setup.bat.")
     os.chdir(ROOT)
@@ -164,8 +195,8 @@ def main() -> None:
         "MYSQL_DATABASE": CONFIG.get("MYSQL_DATABASE", "wildlife"),
         "MYSQL_PASSWORD": CONFIG["MYSQL_PASSWORD"],
         "MYSQL_HOST": LOCAL,
-        "MYSQL_PORT": "33184",
-        "CELERY_BROKER_URL": "redis://127.0.0.1:6394/0",
+        "MYSQL_PORT": str(mysql_port),
+        "CELERY_BROKER_URL": f"redis://{LOCAL}:{redis_port}/0",
         "ARTIFACT_ROOT": str(ROOT / "data"),
     }
     db.update(
@@ -191,29 +222,38 @@ def main() -> None:
                 groups[name] = WinJob(children[name])
 
     try:
-        start(
-            "mysql",
-            [
-                MYSQL / "bin/mysqld.exe",
-                "--no-defaults",
-                f"--basedir={MYSQL}",
-                f"--datadir={BIN / 'mysqldata'}",
-                "--port=33184",
-                "--bind-address=127.0.0.1",
-                "--mysqlx=OFF",
-                "--innodb-buffer-pool-size=96M",
-                "--console",
-            ],
-            env,
-        )
-        wait_for(33184)
-        start(
-            "redis",
-            [REDIS / "redis-server.exe", "--bind", LOCAL, "--port", "6394", "--protected-mode", "yes"],
-            env,
-            REDIS,
-        )
-        wait_for(6394)
+        if not external_db:
+            start(
+                "mysql",
+                [
+                    MYSQL / "bin/mysqld.exe",
+                    "--no-defaults",
+                    f"--basedir={MYSQL}",
+                    f"--datadir={BIN / 'mysqldata'}",
+                    f"--port={mysql_port}",
+                    "--bind-address=127.0.0.1",
+                    "--mysqlx=OFF",
+                    "--innodb-buffer-pool-size=96M",
+                    "--console",
+                ],
+                env,
+            )
+            wait_for(mysql_port)
+            start(
+                "redis",
+                [
+                    REDIS / "redis-server.exe",
+                    "--bind",
+                    LOCAL,
+                    "--port",
+                    str(redis_port),
+                    "--protected-mode",
+                    "yes",
+                ],
+                env,
+                REDIS,
+            )
+            wait_for(redis_port)
         sp.run([PY, "-m", "alembic", "upgrade", "head"], env=db, check=True)
         port = choose_web_port()
         site = f"http://{LOCAL}:{port}"
@@ -289,11 +329,11 @@ def main() -> None:
                 continue
             if name == "mysql":
                 with pymysql.connect(
-                    host=LOCAL, user="root", port=33184, password=CONFIG["MYSQL_ROOT_PASSWORD"]
+                    host=LOCAL, user="root", port=mysql_port, password=CONFIG["MYSQL_ROOT_PASSWORD"]
                 ) as conn:
                     conn.cursor().execute("SHUTDOWN")
             elif name == "redis":
-                redis.Redis(host=LOCAL, port=6394).shutdown()
+                redis.Redis(host=LOCAL, port=redis_port).shutdown()
             else:
                 groups[name].close()
 

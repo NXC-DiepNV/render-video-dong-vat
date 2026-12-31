@@ -1,0 +1,9 @@
+# Override cho chế độ lai: Docker chỉ chạy MySQL và Redis, ứng dụng chạy local trên host.
+# Ví dụ: docker compose -f compose.yaml -f ops/compose.db.yaml up -d mysql redis
+services:
+  mysql:
+    networks: [private, frontend]
+    ports: ["127.0.0.1:${MYSQL_LOCAL_PORT:-33184}:3306"]
+  redis:
+    networks: [private, frontend]
+    ports: ["127.0.0.1:${REDIS_LOCAL_PORT:-6394}:6379"]

@@ -10,11 +10,12 @@ PROVIDER = os.getenv("AI_PROVIDER", "fixture")
 BROKER = os.getenv("CELERY_BROKER_URL", "redis://redis:6379/0")
 ORIGIN = os.getenv("WEB_ORIGIN", "http://127.0.0.1:3100")
 CLI_PROVIDERS = {"codex_cli": "codex", "antigravity_cli": "agy"}
+CLI_RESEARCH_MODES = ("curated", "gemini", "antigravity_search", "codex_search")
 CLI_RESEARCH = os.getenv("AI_CLI_RESEARCH", "curated")
 MODELS = [os.getenv("GEMINI_" + k + "_MODEL", "") for k in ("RESEARCH", "WRITER")]
 if PROVIDER in CLI_PROVIDERS:
     MODELS = [
-        MODELS[0] if CLI_RESEARCH == "gemini" else "curated",
+        MODELS[0] if CLI_RESEARCH == "gemini" else CLI_RESEARCH,
         os.getenv("AI_CLI_MODEL") or "default",
     ]
 

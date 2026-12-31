@@ -26,6 +26,20 @@ export const states: Record<S["State"], string> = {
   cancelling: "Đang hủy",
   cancelled: "Đã hủy",
 };
+// Older workers used needs_asset for both unavailable artwork and failed review.
+export function legacySceneError(r: Run) {
+  return (
+    r.state === "needs_asset" &&
+    r.error?.stage === "writing" &&
+    !r.error.details?.reason
+  );
+}
+export function runLabel(r: Run) {
+  if (legacySceneError(r)) return "Cần kiểm tra cảnh";
+  return r.error?.code === "invalid_story"
+    ? "Kịch bản chưa đạt"
+    : states[r.state];
+}
 export const finished = (s: Run["state"]) =>
   ["ready", "needs_sources", "needs_asset", "failed", "cancelled"].includes(s);
 export async function api<T>(

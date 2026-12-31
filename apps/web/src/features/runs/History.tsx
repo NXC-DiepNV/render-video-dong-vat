@@ -1,7 +1,15 @@
 "use client";
 import { providerLabel } from "@/lib/providers";
 
-import { HistoryPage, usePoll, states, dateVN, api, Run } from "@/lib/api";
+import {
+  HistoryPage,
+  usePoll,
+  states,
+  runLabel,
+  dateVN,
+  api,
+  Run,
+} from "@/lib/api";
 import { useState } from "react";
 import Link from "next/link";
 import { Film, ChevronRight } from "lucide-react";
@@ -40,7 +48,9 @@ export function History() {
           <option value="all">Tất cả trạng thái</option>
           {Object.entries(states).map(([key, label]) => (
             <option value={key} key={key}>
-              {label}
+              {key === "needs_asset"
+                ? "Thiếu hình hoặc cần kiểm tra cảnh"
+                : label}
             </option>
           ))}
         </select>
@@ -76,7 +86,7 @@ function Item({ run: r }: { run: Run }) {
         </small>
       </div>
       <span className={"pill " + r.state}>
-        {states[r.state]}
+        {runLabel(r)}
         {r.progress > 0 && r.progress < 100 ? " · " + r.progress + "%" : ""}
       </span>
       <ChevronRight size={18} />

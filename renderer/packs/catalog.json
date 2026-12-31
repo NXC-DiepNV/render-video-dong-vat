@@ -255,5 +255,235 @@
         "ref_frames": 180
       }
     }
+  },
+  "gecko": {
+    "version": 1,
+    "species": "Eublepharis macularius",
+    "habitat": "Vách đá và nền sỏi bán khô lúc hoàng hôn, có khe đá trú ẩn và bụi cỏ khô.",
+    "motions": {
+      "bask": {
+        "slot": 1,
+        "view": "wide",
+        "action": "Tắc kè hoa báo bò chậm trên phiến đá hoàng hôn với thân và đuôi nguyên vẹn.",
+        "start": "Mỏm đá hoàng hôn",
+        "end": "Thằn lằn trên phiến đá",
+        "ref_first": 0,
+        "ref_frames": 180
+      },
+      "alert": {
+        "slot": 2,
+        "view": "medium",
+        "action": "Bóng kẻ săn mồi lướt qua, thằn lằn khựng lại, ngẩng đầu và cong đuôi cảnh giác.",
+        "start": "Thằn lằn trên phiến đá",
+        "end": "Tư thế cảnh giác",
+        "ref_first": 180,
+        "ref_frames": 150
+      },
+      "lunge": {
+        "slot": 3,
+        "view": "wide",
+        "action": "Kẻ săn mồi lao từ mép phải xuống chụp lấy phần đuôi.",
+        "start": "Tư thế cảnh giác",
+        "end": "Kẻ săn mồi chạm đuôi",
+        "ref_first": 330,
+        "ref_frames": 150
+      },
+      "fracture": {
+        "slot": 4,
+        "view": "diagram",
+        "action": "Mặt cắt đốt sống đuôi hiển thị mặt phẳng gãy sẵn và cơ vòng mạch máu thắt lại cầm máu.",
+        "start": "Kẻ săn mồi chạm đuôi",
+        "end": "Mặt phẳng gãy tách đôi",
+        "ref_first": 480,
+        "ref_frames": 180
+      },
+      "detach": {
+        "slot": 5,
+        "view": "medium",
+        "action": "Đuôi tách gọn khỏi gốc, thân thằn lằn vọt nhanh sang trái thoát thân.",
+        "start": "Mặt phẳng gãy tách đôi",
+        "end": "Đuôi rời trên phiến đá",
+        "ref_first": 660,
+        "ref_frames": 150
+      },
+      "thrash": {
+        "slot": 6,
+        "view": "medium",
+        "action": "Đoạn đuôi rời uốn lượn mạnh, quất qua lại và bật nhảy khỏi mặt đá.",
+        "start": "Đuôi rời trên phiến đá",
+        "end": "Đuôi rời đang giãy",
+        "ref_first": 810,
+        "ref_frames": 180
+      },
+      "nerve_pulse": {
+        "slot": 7,
+        "view": "diagram",
+        "action": "Mặt cắt đoạn đuôi rời cho thấy tủy sống cục bộ (CPG) phát xung điện luân phiên làm cơ co bóp.",
+        "start": "Đuôi rời đang giãy",
+        "end": "Xung thần kinh cục bộ",
+        "ref_first": 990,
+        "ref_frames": 180
+      },
+      "distract": {
+        "slot": 8,
+        "view": "wide",
+        "action": "Kẻ săn mồi bị hút theo đoạn đuôi đang nhảy trong khi thằn lằn rút vào khe đá bên trái.",
+        "start": "Xung thần kinh cục bộ",
+        "end": "Thằn lằn ẩn trong khe đá",
+        "ref_first": 1170,
+        "ref_frames": 180
+      },
+      "fatigue": {
+        "slot": 9,
+        "view": "medium",
+        "action": "Đoạn đuôi rời giãy chậm dần rồi nằm im khi năng lượng dự trữ cạn kiệt.",
+        "start": "Thằn lằn ẩn trong khe đá",
+        "end": "Đuôi rời ngừng chuyển động",
+        "ref_first": 1350,
+        "ref_frames": 150
+      },
+      "seal": {
+        "slot": 10,
+        "view": "detail",
+        "action": "Cận cảnh gốc đuôi trên thân thằn lằn: vết tách khép kín, không chảy máu ồ ạt.",
+        "start": "Đuôi rời ngừng chuyển động",
+        "end": "Gốc đuôi khép kín",
+        "ref_first": 1500,
+        "ref_frames": 150
+      },
+      "regenerate": {
+        "slot": 11,
+        "view": "diagram",
+        "action": "Mặt cắt tái sinh: mầm đuôi mới mọc dài ra với trục ống sụn liền thay đốt sống phân đốt.",
+        "start": "Gốc đuôi khép kín",
+        "end": "Đuôi tái sinh ống sụn",
+        "ref_first": 1650,
+        "ref_frames": 180
+      },
+      "return_rock": {
+        "slot": 12,
+        "view": "wide",
+        "action": "Thằn lằn mang đuôi mới ngắn và trơn hơn bước ra lại phiến đá hoàng hôn, khép vòng mở đầu.",
+        "start": "Đuôi tái sinh ống sụn",
+        "end": "Mỏm đá hoàng hôn",
+        "ref_first": 1830,
+        "ref_frames": 180
+      }
+    }
+  },
+  "snake": {
+    "version": 1,
+    "species": "Python bivittatus",
+    "habitat": "Bìa rừng nhiệt đới ẩm có nền lá mục, tảng đá rêu và rễ cây lớn.",
+    "motions": {
+      "slither": {
+        "slot": 1,
+        "view": "wide",
+        "action": "Trăn đất trườn qua nền lá bìa rừng tiến về phía tảng đá rêu.",
+        "start": "Nền lá bìa rừng",
+        "end": "Trăn dừng cạnh tảng đá",
+        "ref_first": 0,
+        "ref_frames": 180
+      },
+      "cloud_eye": {
+        "slot": 2,
+        "view": "detail",
+        "action": "Cận cảnh đầu trăn: vảy mắt chuyển đục xanh sữa trước kỳ lột xác.",
+        "start": "Trăn dừng cạnh tảng đá",
+        "end": "Mắt đục trước khi lột",
+        "ref_first": 180,
+        "ref_frames": 150
+      },
+      "skin_layer": {
+        "slot": 3,
+        "view": "diagram",
+        "action": "Mặt cắt biểu bì: lớp vảy mới hình thành bên dưới, dịch tách lỏng lớp da cũ phía trên.",
+        "start": "Mắt đục trước khi lột",
+        "end": "Hai lớp da tách nhau",
+        "ref_first": 330,
+        "ref_frames": 180
+      },
+      "rub_snout": {
+        "slot": 4,
+        "view": "medium",
+        "action": "Trăn cọ mõm vào cạnh đá rêu nhám làm rách mép da cũ quanh môi.",
+        "start": "Hai lớp da tách nhau",
+        "end": "Mép da cũ rách ở mõm",
+        "ref_first": 510,
+        "ref_frames": 150
+      },
+      "shed_peel": {
+        "slot": 5,
+        "view": "wide",
+        "action": "Trăn trườn tiến về trước, lớp da cũ trong mờ lộn ngược tuột dần khỏi thân.",
+        "start": "Mép da cũ rách ở mõm",
+        "end": "Lớp da cũ nằm lại trên đá",
+        "ref_first": 660,
+        "ref_frames": 180
+      },
+      "fresh_scales": {
+        "slot": 6,
+        "view": "medium",
+        "action": "Trăn với lớp vảy mới bóng rõ và mắt trong sáng trở lại rời khỏi vỏ da cũ.",
+        "start": "Lớp da cũ nằm lại trên đá",
+        "end": "Trăn vảy mới sẵn sàng",
+        "ref_first": 840,
+        "ref_frames": 150
+      },
+      "tongue_flick": {
+        "slot": 7,
+        "view": "detail",
+        "action": "Cận cảnh đầu trăn thè lưỡi chẻ đôi lấy phân tử mùi trong không khí rồi rụt vào.",
+        "start": "Trăn vảy mới sẵn sàng",
+        "end": "Lưỡi dò hướng mùi",
+        "ref_first": 990,
+        "ref_frames": 150
+      },
+      "jacobson": {
+        "slot": 8,
+        "view": "diagram",
+        "action": "Mặt cắt đầu trăn: mũi lưỡi đưa tín hiệu hóa học lên cơ quan Jacobson ở vòm miệng.",
+        "start": "Lưỡi dò hướng mùi",
+        "end": "Xác định hướng con mồi",
+        "ref_first": 1140,
+        "ref_frames": 180
+      },
+      "ambush": {
+        "slot": 9,
+        "view": "wide",
+        "action": "Trăn cuộn phục kích cạnh rễ cây lớn; con mồi nhỏ chạy vào mép phải khung hình.",
+        "start": "Xác định hướng con mồi",
+        "end": "Trăn ở tư thế phục kích",
+        "ref_first": 1320,
+        "ref_frames": 180
+      },
+      "strike_coil": {
+        "slot": 10,
+        "view": "medium",
+        "action": "Đầu trăn phóng nhanh giữ mồi rồi các vòng thân quấn siết gọn quanh con mồi.",
+        "start": "Trăn ở tư thế phục kích",
+        "end": "Vòng thân siết chặt",
+        "ref_first": 1500,
+        "ref_frames": 150
+      },
+      "jaw_swallow": {
+        "slot": 11,
+        "view": "diagram",
+        "action": "Mặt cắt hộp sọ: dây chằng co giãn và hai nửa hàm dưới tách độc lập mở rộng nuốt mồi.",
+        "start": "Vòng thân siết chặt",
+        "end": "Hàm khép sau khi nuốt",
+        "ref_first": 1650,
+        "ref_frames": 180
+      },
+      "forest_rest": {
+        "slot": 12,
+        "view": "wide",
+        "action": "Trăn nằm yên cạnh vòm rễ nghỉ tiêu hóa, khép lại toàn cảnh bìa rừng ban đầu.",
+        "start": "Hàm khép sau khi nuốt",
+        "end": "Nền lá bìa rừng",
+        "ref_first": 1830,
+        "ref_frames": 180
+      }
+    }
   }
 }

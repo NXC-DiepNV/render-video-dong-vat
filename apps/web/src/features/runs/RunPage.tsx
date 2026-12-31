@@ -5,11 +5,40 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
-import { api, usePoll, Run, states, finished, RunEvent, send } from "@/lib/api";
+import {
+  api,
+  usePoll,
+  HistoryPage,
+  Run,
+  states,
+  runLabel,
+  legacySceneError,
+  finished,
+  RunEvent,
+  send,
+} from "@/lib/api";
 import { Review } from "@/features/review/Review";
 export function RunPage({ id }: { id: string }) {
   const path = "/runs/" + id;
   const { data: r, error } = usePoll<Run>(path);
+  const [newer, setNewer] = useState<Run>();
+  useEffect(() => {
+    if (!r || !finished(r.state) || r.state === "ready") return;
+    const ctrl = new AbortController();
+    api<HistoryPage>("/runs?limit=50", { signal: ctrl.signal })
+      .then(({ items }) => {
+        if (!ctrl.signal.aborted)
+          setNewer(
+            items.find(
+              (item) =>
+                item.episode_id === r.episode_id &&
+                (item.version > r.version || item.parent_run_id === r.run_id),
+            ),
+          );
+      })
+      .catch(() => {});
+    return () => ctrl.abort();
+  }, [r]);
   const [message, fail] = useState("");
   const [busy, set] = useState(false);
   const [events, update] = useState<RunEvent[]>([]);
@@ -64,15 +93,21 @@ export function RunPage({ id }: { id: string }) {
       <h1>{r.title}</h1>
       <div className="row heading">
         <div className="row meta">
-          <span className={"pill " + r.state}>{states[r.state]}</span> v
-          {r.version} · {providerLabel(r.provider)}{" "}
+          <span className={"pill " + r.state}>{runLabel(r)}</span> v{r.version}{" "}
+          · {providerLabel(r.provider)}{" "}
           {r.scene_count &&
             " · " + r.scene_count + " cảnh · " + r.duration_s + " giây"}
         </div>
-        {r.state !== "ready" && (
-          <button disabled={busy || r.state === "cancelling"} onClick={act}>
-            {active ? "Hủy dựng" : "Thử lại"}
-          </button>
+        {newer ? (
+          <Link className="back" href={"/runs/" + newer.run_id}>
+            Mở lần dựng mới hơn · v{newer.version}
+          </Link>
+        ) : (
+          r.state !== "ready" && (
+            <button disabled={busy || r.state === "cancelling"} onClick={act}>
+              {active ? "Hủy dựng" : "Thử lại"}
+            </button>
+          )
         )}
       </div>
       {active && (
@@ -102,8 +137,15 @@ export function RunPage({ id }: { id: string }) {
       {(error || message) && <p role="alert">{error || message}</p>}
       {r.error && (
         <div className="alert" role="alert">
-          <b>{r.error.message}</b>
-          <p>{String(r.error.details?.brief || "")}</p>
+          {newer && <p>Lỗi dưới đây thuộc lần dựng v{r.version}.</p>}
+          <b>
+            {legacySceneError(r)
+              ? "Lần dựng này dừng khi đối chiếu lời kể với hình. Mã lỗi cũ chưa phân biệt được thiếu hình với sai kịch bản."
+              : r.error.message}
+          </b>
+          <p>
+            {String(r.error.details?.brief || r.error.details?.issues || "")}
+          </p>
           <small>
             {r.error.stage} · {r.error.code} {r.error.scene_id} ·{" "}
             {r.error.trace_id}
@@ -131,7 +173,9 @@ export function RunPage({ id }: { id: string }) {
         <summary>Nhật ký công đoạn</summary>
         {events.map((e) => (
           <p key={e.id}>
-            {states[e.event_type as Run["state"]]}{" "}
+            {e.event_type === r.state
+              ? runLabel(r)
+              : states[e.event_type as Run["state"]]}{" "}
             {String(e.payload.scene_id || "")} · {String(e.payload.progress)}%{" "}
             {e.payload.reused ? " · Dùng lại hình" : ""}
           </p>

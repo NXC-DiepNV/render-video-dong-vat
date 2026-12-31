@@ -24,13 +24,19 @@ Thêm `--check-ai` vào cuối lệnh để chỉ kiểm tra chương trình và
 | Biến | Ý nghĩa |
 |---|---|
 | AI_PROVIDER | fixture, gemini, codex_cli hoặc antigravity_cli. Tham số --provider được ưu tiên. |
-| AI_CLI_RESEARCH | curated dùng nguồn có sẵn. gemini bật tra cứu Google Search, cần GEMINI_API_KEY và GEMINI_RESEARCH_MODEL. |
+| AI_CLI_RESEARCH | curated dùng nguồn có sẵn. gemini bật tra cứu Google Search, cần GEMINI_API_KEY và GEMINI_RESEARCH_MODEL. antigravity_search và codex_search dùng CLI tương ứng để tra cứu. |
 | AI_CLI_MODEL | Để trống dùng mặc định của CLI hoặc đặt tên model tài khoản hỗ trợ. |
 | AI_CLI_BIN | Tùy chọn đường dẫn tuyệt đối tới codex.exe hoặc agy.exe, không có dấu nháy, không kèm tham số. Xóa giá trị nếu chuyển CLI và muốn tự dò. |
 | AI_CLI_HOME | Thư mục gốc riêng cho hồ sơ đăng nhập. Studio tạo thư mục con theo tên provider. |
 | AI_MAX_CALLS, AI_TIMEOUT_S, AI_MAX_REPAIRS | Giới hạn số lượt, tổng thời gian tính bằng giây và số lượt sửa tối đa 2. Nếu viết chậm, có thể tăng AI_TIMEOUT_S lên 480. |
 
 Không cần đổi schema hoặc chạy lại migration riêng cho CLI. Luôn khởi động lại ứng dụng sau khi sửa .env. Bản Windows dùng công cụ local. Image Docker cơ bản chưa chứa CLI. Không đặt đường dẫn Windows vào container Linux.
+
+## Tra cứu web bằng CLI
+
+Có thể dùng `AI_PROVIDER=codex_cli` cùng `AI_CLI_RESEARCH=antigravity_search`. Cần đăng nhập cả hai CLI và dùng bản agy hỗ trợ `--json-schema`, `--input-format stream-json` và `--output-format stream-json`. Kiểm tra bằng `agy --help` và `.\.venv\Scripts\python.exe ops\windows_local.py --check-ai`. Kiểm tra đăng nhập chưa xác nhận quyền tìm kiếm hay chất lượng nguồn.
+
+Worker yêu cầu một báo cáo JSON. Với Antigravity, worker đối chiếu nguồn bằng URL khi công cụ trả danh sách liên kết. Nếu CLI chỉ báo hoàn thành tìm kiếm mà ẩn kết quả, thông tin nguồn và đoạn tóm tắt do mô hình cung cấp, chưa được đối chiếu độc lập với trang gốc. Cần kiểm tra nguồn trước khi xuất bản. Với `AI_CLI_RESEARCH=codex_search`, dùng bản Codex hỗ trợ `exec --json --web-search live --output-schema` (đã kiểm ngoại tuyến với 0.180.0). Worker chỉ bỏ qua cảnh báo có mức `warning`, yêu cầu câu trả lời cuối và thông tin token. Mỗi nguồn khai báo phải khớp URL HTTPS từ sự kiện web_search của công cụ, thường là open_page hoặc find_in_page. Sự kiện `tool_call` có tên `tool_search` chỉ mô tả việc tra danh sách công cụ. Worker bỏ qua sự kiện này riêng trong bước nghiên cứu. Cả sự kiện này lẫn câu truy vấn đều không được coi là nguồn. Với model dùng `code_mode_only`, worker chỉ bỏ qua thông báo `tool_call / exec` thuần túy khi nghiên cứu có URL từ sự kiện `web_search` riêng. Thiếu URL dẫn đến `needs_sources`. Worker vẫn từ chối `command_execution`, lệnh hoặc dữ liệu đính kèm `exec` và không chạy mã trong phản hồi. Khi gặp tác vụ ngoài phạm vi, thông báo mới ghi loại sự kiện và tên công cụ nếu có định dạng hợp lệ, không ghi tham số hay nội dung phản hồi. Với Codex, mỗi dữ kiện có một trích đoạn riêng. Worker giữ các đoạn khác nhau của cùng URL và so trích đoạn với văn bản công cụ trả về. Khi CLI chỉ gửi URL hoặc trả một phần trang không chứa trích dẫn, đoạn chờ kiểm tra chỉ dùng để định vị trong bản gốc. Với dấu ba chấm, worker chọn một phần liên tục, không ghép hai đoạn. Lượt duyệt độc lập dùng Codex Search để mở lại từng URL và xác nhận từng mã dữ kiện, kể cả khi người viết là Antigravity. Đây vẫn là kiểm tra bằng AI. Không có lượt gọi bổ sung cho bước đối chiếu này, nhưng lượt duyệt có thể sử dụng thêm thời gian và token. Nếu công cụ không mở lại đúng URL hoặc người duyệt không xác nhận dữ kiện, hệ thống dừng ở `needs_sources`. Một tài liệu có thể có nhiều mục bằng chứng cùng URL, mỗi mục liên kết đến những dữ kiện dùng chung trích đoạn. Thiếu dữ liệu, sai liên kết hoặc phản hồi sai định dạng dẫn tới `needs_sources`. Lỗi `missing_json_object` nghĩa là không tìm thấy đối tượng JSON trong câu trả lời. Mỗi lần thử lại có thể dùng thêm hạn mức AI.
 
 ## Nguồn và nội dung gửi đi
 
@@ -52,4 +58,4 @@ docker compose -f compose.yaml -f ops/compose.cli.yaml up -d --build
 
 Chỉ worker-ai gắn thư mục binary chỉ đọc cùng volume cli-profiles. Đăng nhập Codex theo mã thiết bị cần tài khoản cho phép. Kiểm tra tương thích của CLI với môi trường container. Cấu hình này mới kiểm tra cú pháp.
 
-AI_MAX_TOKENS áp dụng cho tổng usage do CLI và Gemini trả về, kiểm tra sau mỗi lượt. Hạn mức này có thể bị vượt trong lượt đang chạy và không phải giới hạn thanh toán. Hãy theo dõi hạn mức tài khoản.
+AI_MAX_TOKENS áp dụng cho tổng usage do CLI và Gemini trả về, kiểm tra sau mỗi lượt. Hạn mức này có thể bị vượt trong lượt đang chạy và không phải giới hạn thanh toán. Hãy theo dõi hạn mức tài khoản. Khi CLI chạm ngưỡng trước lượt tiếp theo hoặc vượt ngưỡng sau một lượt, lỗi ai_budget hiển thị tổng, giới hạn và số token theo từng lượt. Thử lại sẽ nghiên cứu lại. Worker chỉ gửi schema tìm kiếm và kiểm nguồn qua tùy chọn của CLI. Khi sửa kịch bản trong cùng tập, nếu đã mở đủ trang, xác nhận đủ mã F và đáp án, worker dùng lại kết quả xác minh khi tiêu đề, dữ kiện và URL giữ nguyên. Mỗi bản sửa đạt kiểm tra cấu trúc vẫn phải qua lượt duyệt nội dung độc lập.

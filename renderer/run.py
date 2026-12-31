@@ -54,10 +54,16 @@ def assemble(ep,d):
 def ambience(out,pack,plan):
     """Keep original sound cues when retiming a take. Other habitat uses a neutral wind bed."""
     audio=out/'ambience.wav'
-    if plan['pack']=='koel':
-        # No imitation of a species-specific call.
-        chain=('anoisesrc=color=pink:amplitude=0.14:sample_rate=48000:seed=17,'
-               'highpass=f=130,lowpass=f=1850,tremolo=f=0.41:d=0.49,'
+    if plan['pack'] in ('koel','gecko','snake'):
+        # Neutral habitat wind/forest bed, never imitating a species-specific call.
+        beds={
+            'koel':('pink',0.14,17,130,1850,0.41,0.49),
+            'gecko':('brown',0.12,29,110,1400,0.27,0.38),
+            'snake':('pink',0.11,43,95,1250,0.22,0.35),
+        }
+        color,amp,seed,hp,lp,tf,td=beds[plan['pack']]
+        chain=(f'anoisesrc=color={color}:amplitude={amp}:sample_rate=48000:seed={seed},'
+               f'highpass=f={hp},lowpass=f={lp},tremolo=f={tf}:d={td},'
                f'atrim=end_sample={plan["total_frames"]*1600},afade=t=in:d=0.25,'
                f'afade=t=out:st={plan["duration_s"]-.45}:d=0.45')
         studio.run(*studio.FF,'-f','lavfi','-i',chain,'-ac','2','-c:a','pcm_s16le',audio)

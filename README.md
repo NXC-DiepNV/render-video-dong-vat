@@ -11,7 +11,7 @@ Cần Internet, Windows 10/11 x64 có PowerShell và curl.exe. Mở PowerShell t
 .\start.bat
 ```
 
-**Những lần sau chỉ cần chạy `.\start.bat`.** Mở địa chỉ in ra, thường là [127.0.0.1:3100](http://127.0.0.1:3100). Nếu cổng này bận, dùng địa chỉ 3101 được thông báo. Giữ cửa sổ mở. Chờ dựng xong và nhấn Ctrl+C để dừng.
+**Những lần sau chỉ cần chạy `.\start.bat`.** Mở địa chỉ in ra, thường là [127.0.0.1:3100](http://127.0.0.1:3100). Có thể mở [localhost:3100](http://localhost:3100) trên cùng máy. Nếu cổng này bận, dùng cổng 3101 được thông báo. Khi thử lại, mỗi lần dựng có liên kết riêng. Mở trang cũ và chọn **Mở lần dựng mới hơn** để theo dõi phiên bản mới trong 50 lần dựng gần nhất. Giữ cửa sổ mở. Chờ dựng xong và nhấn Ctrl+C để dừng.
 
 Bộ cài tự tạo .env khi chưa có, tải công cụ vào runs, khởi tạo MySQL và build web. Bản mới dùng fixture với ba tựa mẫu. Cài CLI riêng nếu muốn dùng kịch bản AI. Xem [hướng dẫn cài đặt, cập nhật và chuyển máy](docs/13-CAI-WINDOWS.md). Kiểm tra bản cài không tải lại bằng `.\setup.bat --check`.
 
